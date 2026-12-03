@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "execreward"
+version = "0.1.0"
+description = "Learning text-to-SQL from an execution reward: LoRA fine-tuning and GRPO-style RL on generated databases."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Einat" }]
+# The generator and evaluator use the standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+# Model loading and training. Installed in Colab and, for
+# tiny-model smoke tests, on the laptop.
+# Lower bounds are the versions tested on the laptop. Without them, pip keeps
+# whatever older version Colab has preinstalled.
+train = [
+    "torch",
+    "transformers>=5.24",
+    "peft>=0.22",
+    "accelerate>=1.16",
+]
+# Plots for the report.
+analysis = ["matplotlib"]
+# Pinned so the laptop and CI lint, format and type-check identically.
+dev = ["pytest==9.2.0", "ruff==0.17.6", "mypy==2.4.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+# The Colab notebook is a thin runner made of shell lines; it is not linted.
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "needs_torch: test needs the 'train' extras (skipped when torch is not installed)",
+]

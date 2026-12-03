@@ -1,0 +1,23 @@
+# RL with the execution reward, starting from the sft_small adapter.
+# RL trains on the answers-only split: its first `validation_questions` are
+# held out for validation, the rest are drawn in a seeded order.
+
+seed = 0
+steps = 300
+
+# One step: sample `samples` replies for each of `questions` questions (as in
+# configs/timing.toml), reward each, one update.
+questions = 4
+samples = 8
+temperature = 1.0       # with no top-k or top-p, replies come from exactly the policy we train
+max_new_tokens = 128    # correct replies are about 30 tokens
+micro_batch = 8         # sequences per forward/backward pass
+
+lr = 2e-5               # a guess: 10x below SFT's, as RL gradients are noisier
+warmup_fraction = 0.1   # rise linearly over the first 10% of steps, then fall linearly to 0
+max_grad_norm = 1.0
+
+# Greedy strict and lenient scores on the held-out questions, at step 0 and
+# every `validate_every` steps; a checkpoint is saved at the same points.
+validate_every = 50
+validation_questions = 100

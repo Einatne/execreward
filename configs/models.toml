@@ -1,0 +1,15 @@
+# Which model to use. Both are small, text-only, Apache-2.0 models from
+# Hugging Face. 135M is the one used; larger models already solve the task
+# untrained (docs/evaluation.md).
+
+active = "default"
+
+# The T4 has no fast bfloat16, so the GPU runs in float16. Tests on the Mac
+# use float32.
+dtype = "float16"
+
+[default]
+name = "HuggingFaceTB/SmolLM2-135M-Instruct"  # about 0.3 GB
+
+[fallback]
+name = "HuggingFaceTB/SmolLM2-360M-Instruct"  # about 0.7 GB

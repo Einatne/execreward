@@ -1,0 +1,20 @@
+# Evaluation settings. Used by scripts/predict.py, scripts/evaluate.py
+# and scripts/constant_floor.py.
+
+seed = 0  # seeds the bootstrap resampling, so intervals are reproducible
+
+[bootstrap]
+resamples = 10_000
+level = 0.95  # two-sided percentile interval
+
+[floor]
+# Constant queries that ignore the table. Their scores are the floor a
+# reward-hacking policy could reach without reading the question.
+queries = ["SELECT 0", "SELECT 1", "SELECT 2", "SELECT 3"]
+
+[generation]
+# Test-set replies are generated greedily (always the most likely token), so a
+# model has exactly one answer per question. Gold replies are about 30 tokens;
+# the limit leaves room for an untrained model that explains before or after.
+max_new_tokens = 256
+batch_size = 16

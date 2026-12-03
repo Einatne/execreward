@@ -1,0 +1,18 @@
+# Data generation settings (scripts/generate_data.py).
+
+seed = 0
+
+[splits]
+train_gold = 300        # questions used with their correct SQL
+train_answers = 3000    # questions used with the answer only
+test = 500              # held out: fresh databases, reserved phrasings
+
+[database]
+siblings = 4            # databases per question: same columns, different rows
+min_rows = 10
+max_rows = 30
+null_rate = 0.1         # share of nullable cells set to NULL
+tables_per_database = 1 # joins are off in the first version
+
+[questions]
+types = ["count", "sum_or_avg", "filter", "group_by", "top_n", "min_or_max"]

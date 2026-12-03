@@ -1,0 +1,97 @@
+{
+  "examples": {
+    "test": 500,
+    "train_answers": 3000,
+    "train_gold": 300
+  },
+  "null_affected": {
+    "any_sibling": 0.4763,
+    "per_type_sibling_0": {
+      "count": 0.2429,
+      "filter": 0.3207,
+      "group_by": 0.2354,
+      "min_or_max": 0.0979,
+      "sum_or_avg": 0.336,
+      "top_n": 0.1991
+    },
+    "sibling_0": 0.2387
+  },
+  "per_theme": {
+    "employees": 705,
+    "flights": 786,
+    "orders": 733,
+    "products": 787,
+    "students": 789
+  },
+  "per_type": {
+    "test": {
+      "count": 84,
+      "filter": 83,
+      "group_by": 83,
+      "min_or_max": 83,
+      "sum_or_avg": 84,
+      "top_n": 83
+    },
+    "train_answers": {
+      "count": 500,
+      "filter": 500,
+      "group_by": 500,
+      "min_or_max": 500,
+      "sum_or_avg": 500,
+      "top_n": 500
+    },
+    "train_gold": {
+      "count": 50,
+      "filter": 50,
+      "group_by": 50,
+      "min_or_max": 50,
+      "sum_or_avg": 50,
+      "top_n": 50
+    }
+  },
+  "provenance": {
+    "configs": [
+      "configs/data.toml",
+      "configs/runner.toml"
+    ],
+    "git_commit": "769669bf72104a38473f4079b4133ae3bf9c8c0d",
+    "git_dirty": false,
+    "python": "3.12.13",
+    "sqlite": "3.53.1"
+  },
+  "rejection_rate": {
+    "count": 0.5293,
+    "filter": 0.0171,
+    "group_by": 0.0839,
+    "min_or_max": 0.0918,
+    "sum_or_avg": 0.1207,
+    "top_n": 0.3105
+  },
+  "rejection_reasons": {
+    "count": {
+      "zero_count": 713
+    },
+    "filter": {
+      "empty": 10,
+      "keeps_all_rows": 1
+    },
+    "group_by": {
+      "null_answer": 58
+    },
+    "min_or_max": {
+      "null_answer": 64
+    },
+    "sum_or_avg": {
+      "null_answer": 87
+    },
+    "top_n": {
+      "tie_at_cutoff": 285
+    }
+  },
+  "rows_per_database": {
+    "max": 30,
+    "mean": 20.16,
+    "min": 10
+  },
+  "seed": 0
+}

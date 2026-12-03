@@ -1,0 +1,18 @@
+# Supervised fine-tuning, small version: the first 10 questions with
+# correct SQL (why 10: docs/fine-tuning.md). sft_full.toml differs
+# only in its data and in `epochs`.
+
+seed = 0
+splits = ["train_gold"]
+examples = 10
+
+epochs = 57             # about 57 steps, as with 300 examples and 3 epochs
+batch_size = 16
+lr = 2e-4               # a usual rate for LoRA; full fine-tuning would use ~10x less
+warmup_fraction = 0.1   # rise linearly over the first 10% of steps, then fall linearly to 0
+max_grad_norm = 1.0
+
+# LoRA on all seven decoder projections (modeling.LORA_TARGETS); B starts at
+# zero, so step 0 is exactly the untrained model.
+lora_r = 16
+lora_alpha = 32

@@ -1,0 +1,26 @@
+# The timing test (scripts/time_model.py): time one RL step and the greedy
+# evaluation on the T4, then project the full RL run. A model is kept only if
+# the RL run projects to `budget_hours` or less.
+
+seed = 0
+
+# One RL step, as in configs/grpo.toml
+questions = 4            # questions per step
+samples = 8              # sampled replies per question
+temperature = 1.0
+max_new_tokens = 128     # correct replies are about 30 tokens
+micro_batch = 8          # sequences per forward/backward pass
+lora_r = 16
+lora_alpha = 32
+warmup = 1               # untimed steps first
+repeats = 3              # timed steps; the median is used
+
+# Greedy evaluation
+eval_questions = 64      # timed, then scaled to the full test set
+
+# The full RL run
+rl_steps = 300
+validate_every = 50      # steps between validation checks
+validation_questions = 100
+test_questions = 500
+budget_hours = 3.0

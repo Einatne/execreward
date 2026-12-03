@@ -1,0 +1,38 @@
+{
+  "data": {
+    "file": "data/test.jsonl",
+    "questions": 500,
+    "sha256": "9eebed656a02439e45c682816b57046878a078e51ac1859503c2b1aedf96a6a5"
+  },
+  "generation": {
+    "batch_size": 16,
+    "decoding": "greedy",
+    "max_new_tokens": 256
+  },
+  "hit_limit": 0,
+  "model": {
+    "adapter": "/content/drive/MyDrive/execreward/checkpoints/sft_n50",
+    "device": "cuda",
+    "dtype": "float16",
+    "name": "HuggingFaceTB/SmolLM2-135M-Instruct"
+  },
+  "provenance": {
+    "configs": [
+      "configs/models.toml",
+      "configs/eval.toml"
+    ],
+    "git_commit": "79d291d79a21a0645faee01d809042e76980ce13",
+    "git_dirty": true,
+    "packages": {
+      "peft": "0.22.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0"
+    },
+    "python": "3.13.16",
+    "sqlite": "3.45.1"
+  },
+  "seconds": {
+    "generate": 76.01882805700006,
+    "load": 6.358780161000027
+  }
+}

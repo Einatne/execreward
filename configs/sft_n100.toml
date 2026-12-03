@@ -1,0 +1,19 @@
+# Data-size sweep: fine-tune on the first 100 examples
+# with correct SQL. Epochs are set so the run takes about as many steps as
+# 300 examples for 3 epochs (57): here 8 x 7 = 56. Otherwise
+# identical to sft_small.toml.
+
+seed = 0
+splits = ["train_gold"]
+examples = 100
+
+epochs = 8
+batch_size = 16
+lr = 2e-4               # a usual rate for LoRA; full fine-tuning would use ~10x less
+warmup_fraction = 0.1   # rise linearly over the first 10% of steps, then fall linearly to 0
+max_grad_norm = 1.0
+
+# LoRA on all seven decoder projections (modeling.LORA_TARGETS); B starts at
+# zero, so step 0 is exactly the untrained model.
+lora_r = 16
+lora_alpha = 32

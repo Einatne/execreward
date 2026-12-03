@@ -1,0 +1,13 @@
+# Limits for the safe query runner. Used for gold SQL during data
+# generation and for model-written SQL in evaluation and RL.
+
+# SQLite calls our progress handler every `progress_interval` virtual-machine
+# instructions. The query is stopped once it has used `max_vm_steps`
+# instructions (deterministic: same answer on every machine) or `timeout_s`
+# seconds of wall-clock time (a backstop for slow machines).
+progress_interval = 1000
+max_vm_steps = 5_000_000
+timeout_s = 1.0
+
+max_rows = 1000          # a result with more rows than this is rejected
+max_sql_length = 10_000  # characters; longer queries are rejected by SQLite

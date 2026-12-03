@@ -1,0 +1,31 @@
+{
+  "data": {
+    "examples": 100,
+    "files": {
+      "train_gold.jsonl": "e36351f9d25c637a380b95e023fe1f4740279add085260ebe0a7e1df0878fda2"
+    }
+  },
+  "model": {
+    "device": "cuda",
+    "dtype": "float16",
+    "name": "HuggingFaceTB/SmolLM2-135M-Instruct"
+  },
+  "provenance": {
+    "configs": [
+      "configs/models.toml",
+      "configs/sft_n100.toml"
+    ],
+    "git_commit": "79d291d79a21a0645faee01d809042e76980ce13",
+    "git_dirty": true,
+    "packages": {
+      "peft": "0.22.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0"
+    },
+    "python": "3.13.16",
+    "sqlite": "3.45.1"
+  },
+  "seconds": 33.25740134700004,
+  "steps": 56,
+  "trainable_parameters": 4884480
+}

@@ -1,0 +1,1650 @@
+{
+  "data": {
+    "test": {
+      "file": "data/test.jsonl",
+      "sha256": "9eebed656a02439e45c682816b57046878a078e51ac1859503c2b1aedf96a6a5"
+    },
+    "train_answers": {
+      "file": "data/train_answers.jsonl",
+      "sha256": "142d72ce7c8eb28d5a8eede2b882f8cbcaf70732b1ea608c921f83f05567d4a6"
+    }
+  },
+  "provenance": {
+    "configs": [
+      "configs/eval.toml",
+      "configs/runner.toml"
+    ],
+    "git_commit": "5f955333dc15b550fe3cc3dcdc3180617c179d83",
+    "git_dirty": false,
+    "python": "3.12.13",
+    "sqlite": "3.53.1"
+  },
+  "test": {
+    "SELECT 0": {
+      "bootstrap": {
+        "level": 0.95,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 84
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 2,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 81
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.060240963855421686
+            ],
+            "mean": 0.024096385542168676
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.060240963855421686
+            ],
+            "mean": 0.024096385542168676
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 84
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 0,
+          "forbidden": 0,
+          "lucky_match": 2,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 498
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "ci": [
+            0.0,
+            0.01
+          ],
+          "mean": 0.004
+        },
+        "lucky_match": {
+          "ci": [
+            0.0,
+            0.01
+          ],
+          "mean": 0.004
+        },
+        "n": 500,
+        "strict": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      }
+    },
+    "SELECT 1": {
+      "bootstrap": {
+        "level": 0.95,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 24,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 60
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.19047619047619047,
+              0.38095238095238093
+            ],
+            "mean": 0.2857142857142857
+          },
+          "lucky_match": {
+            "ci": [
+              0.19047619047619047,
+              0.38095238095238093
+            ],
+            "mean": 0.2857142857142857
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 3,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 80
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.08433734939759036
+            ],
+            "mean": 0.03614457831325301
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.08433734939759036
+            ],
+            "mean": 0.03614457831325301
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 84
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 0,
+          "forbidden": 0,
+          "lucky_match": 27,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 473
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "ci": [
+            0.036,
+            0.074
+          ],
+          "mean": 0.054
+        },
+        "lucky_match": {
+          "ci": [
+            0.036,
+            0.074
+          ],
+          "mean": 0.054
+        },
+        "n": 500,
+        "strict": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      }
+    },
+    "SELECT 2": {
+      "bootstrap": {
+        "level": 0.95,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 22,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 62
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.16666666666666666,
+              0.35714285714285715
+            ],
+            "mean": 0.2619047619047619
+          },
+          "lucky_match": {
+            "ci": [
+              0.16666666666666666,
+              0.35714285714285715
+            ],
+            "mean": 0.2619047619047619
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 3,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 80
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.08433734939759036
+            ],
+            "mean": 0.03614457831325301
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.08433734939759036
+            ],
+            "mean": 0.03614457831325301
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 84
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 0,
+          "forbidden": 0,
+          "lucky_match": 25,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 475
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "ci": [
+            0.032,
+            0.07
+          ],
+          "mean": 0.05
+        },
+        "lucky_match": {
+          "ci": [
+            0.032,
+            0.07
+          ],
+          "mean": 0.05
+        },
+        "n": 500,
+        "strict": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      }
+    },
+    "SELECT 3": {
+      "bootstrap": {
+        "level": 0.95,
+        "resamples": 10000,
+        "seed": 0
+      },
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 15,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 69
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.09523809523809523,
+              0.2619047619047619
+            ],
+            "mean": 0.17857142857142858
+          },
+          "lucky_match": {
+            "ci": [
+              0.09523809523809523,
+              0.2619047619047619
+            ],
+            "mean": 0.17857142857142858
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 84
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 84,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 83
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "n": 83,
+          "strict": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 0,
+          "forbidden": 0,
+          "lucky_match": 15,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 485
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "ci": [
+            0.016,
+            0.046
+          ],
+          "mean": 0.03
+        },
+        "lucky_match": {
+          "ci": [
+            0.016,
+            0.046
+          ],
+          "mean": 0.03
+        },
+        "n": 500,
+        "strict": {
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      }
+    }
+  },
+  "train_answers": {
+    "SELECT 0": {
+      "bootstrap": null,
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 1,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 499
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.002
+          },
+          "lucky_match": {
+            "mean": 0.002
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 0,
+          "forbidden": 0,
+          "lucky_match": 1,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 2999
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "mean": 0.0003333333333333333
+        },
+        "lucky_match": {
+          "mean": 0.0003333333333333333
+        },
+        "n": 3000,
+        "strict": {
+          "mean": 0.0
+        }
+      }
+    },
+    "SELECT 1": {
+      "bootstrap": null,
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 14,
+            "forbidden": 0,
+            "lucky_match": 138,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 348
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.304
+          },
+          "lucky_match": {
+            "mean": 0.276
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.028
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 9,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 491
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.018
+          },
+          "lucky_match": {
+            "mean": 0.018
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 1,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 499
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.002
+          },
+          "lucky_match": {
+            "mean": 0.002
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 14,
+          "forbidden": 0,
+          "lucky_match": 148,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 2838
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "mean": 0.054
+        },
+        "lucky_match": {
+          "mean": 0.04933333333333333
+        },
+        "n": 3000,
+        "strict": {
+          "mean": 0.004666666666666667
+        }
+      }
+    },
+    "SELECT 2": {
+      "bootstrap": null,
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 1,
+            "forbidden": 0,
+            "lucky_match": 135,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 364
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.272
+          },
+          "lucky_match": {
+            "mean": 0.27
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.002
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 8,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 492
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.016
+          },
+          "lucky_match": {
+            "mean": 0.016
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 4,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 496
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.008
+          },
+          "lucky_match": {
+            "mean": 0.008
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 1,
+          "forbidden": 0,
+          "lucky_match": 147,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 2852
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "mean": 0.04933333333333333
+        },
+        "lucky_match": {
+          "mean": 0.049
+        },
+        "n": 3000,
+        "strict": {
+          "mean": 0.0003333333333333333
+        }
+      }
+    },
+    "SELECT 3": {
+      "bootstrap": null,
+      "by_qtype": {
+        "count": {
+          "categories": {
+            "correct": 1,
+            "forbidden": 0,
+            "lucky_match": 91,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 408
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.184
+          },
+          "lucky_match": {
+            "mean": 0.182
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.002
+          }
+        },
+        "filter": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "group_by": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "min_or_max": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 4,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 496
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.008
+          },
+          "lucky_match": {
+            "mean": 0.008
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "sum_or_avg": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 1,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 499
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.002
+          },
+          "lucky_match": {
+            "mean": 0.002
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        },
+        "top_n": {
+          "categories": {
+            "correct": 0,
+            "forbidden": 0,
+            "lucky_match": 0,
+            "no_sql": 0,
+            "runtime_error": 0,
+            "sql_error": 0,
+            "wrong_result": 500
+          },
+          "extra_columns": 0,
+          "lenient": {
+            "mean": 0.0
+          },
+          "lucky_match": {
+            "mean": 0.0
+          },
+          "n": 500,
+          "strict": {
+            "mean": 0.0
+          }
+        }
+      },
+      "overall": {
+        "categories": {
+          "correct": 1,
+          "forbidden": 0,
+          "lucky_match": 96,
+          "no_sql": 0,
+          "runtime_error": 0,
+          "sql_error": 0,
+          "wrong_result": 2903
+        },
+        "extra_columns": 0,
+        "lenient": {
+          "mean": 0.03233333333333333
+        },
+        "lucky_match": {
+          "mean": 0.032
+        },
+        "n": 3000,
+        "strict": {
+          "mean": 0.0003333333333333333
+        }
+      }
+    }
+  }
+}

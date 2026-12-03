@@ -1,0 +1,500 @@
+{"category":"correct","error":null,"id":"test-00000","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Madrid' AND salary > 120000","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00001","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(distance) FROM flights WHERE origin = 'FCO'","strict":false}
+{"category":"correct","error":null,"id":"test-00002","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 18","strict":true}
+{"category":"correct","error":null,"id":"test-00003","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(score) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00004","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5","strict":false}
+{"category":"correct","error":null,"id":"test-00005","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(quantity) FROM orders WHERE channel = 'phone'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00006","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'FCO' AND delay < 110","strict":false}
+{"category":"sql_error","error":"no such function: mean","id":"test-00007","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(amount) FROM orders WHERE status = 'delivered'","strict":false}
+{"category":"correct","error":null,"id":"test-00008","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 30","strict":true}
+{"category":"correct","error":null,"id":"test-00009","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00010","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00011","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(delay_minutes) FROM flights WHERE origin = 'LHR'","strict":true}
+{"category":"correct","error":null,"id":"test-00012","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Madrid' AND salary < 120000","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00013","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'electronics'","strict":false}
+{"category":"correct","error":null,"id":"test-00014","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance < 2400","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00015","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00016","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 60","strict":false}
+{"category":"correct","error":null,"id":"test-00017","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(distance) FROM flights WHERE origin = 'FCO'","strict":true}
+{"category":"correct","error":null,"id":"test-00018","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'MAD' AND distance > 2700","strict":true}
+{"category":"correct","error":null,"id":"test-00019","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(score) FROM students WHERE major = 'economics'","strict":true}
+{"category":"correct","error":null,"id":"test-00020","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 50","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00021","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00022","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00023","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(price) FROM products WHERE category = 'kitchen'","strict":true}
+{"category":"correct","error":null,"id":"test-00024","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Nordair' AND distance < 1400","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00025","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(amount) FROM orders WHERE status = 'pending'","strict":false}
+{"category":"correct","error":null,"id":"test-00026","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating < 1.8","strict":true}
+{"category":"correct","error":null,"id":"test-00027","lenient":true,"qtype":"group_by","sql":"SELECT airline, AVG(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00028","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"correct","error":null,"id":"test-00029","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(price) FROM products WHERE brand = 'Umbra'","strict":true}
+{"category":"correct","error":null,"id":"test-00030","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE department = 'engineering' AND years > 15","strict":true}
+{"category":"correct","error":null,"id":"test-00031","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(quantity) FROM orders WHERE channel = 'phone'","strict":true}
+{"category":"correct","error":null,"id":"test-00032","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score > 80","strict":true}
+{"category":"correct","error":null,"id":"test-00033","lenient":true,"qtype":"group_by","sql":"SELECT department, MAX(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00034","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00035","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE origin = 'FRA'","strict":true}
+{"category":"correct","error":null,"id":"test-00036","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND score < 30","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00037","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(years) FROM employees WHERE department = 'finance'","strict":false}
+{"category":"correct","error":null,"id":"test-00038","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 140","strict":true}
+{"category":"correct","error":null,"id":"test-00039","lenient":true,"qtype":"group_by","sql":"SELECT major, AVG(age) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00040","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00041","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(quantity) FROM orders WHERE channel = 'store'","strict":true}
+{"category":"correct","error":null,"id":"test-00042","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Aerolux' AND distance > 1900","strict":true}
+{"category":"correct","error":null,"id":"test-00043","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(amount) FROM orders WHERE channel = 'app'","strict":true}
+{"category":"correct","error":null,"id":"test-00044","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE age > 22","strict":true}
+{"category":"correct","error":null,"id":"test-00045","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"forbidden","error":"Incorrect number of bindings supplied. The current statement uses 1, and there are 0 supplied.","id":"test-00046","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes < ?","strict":false}
+{"category":"correct","error":null,"id":"test-00047","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(delay_minutes) FROM flights WHERE airline = 'Nordair'","strict":true}
+{"category":"correct","error":null,"id":"test-00048","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Globex' AND stock > 340","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00049","lenient":false,"qtype":"sum_or_avg","sql":"SELECT MIN(salary) FROM employees WHERE department = 'marketing'","strict":false}
+{"category":"correct","error":null,"id":"test-00050","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE price < 90","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00051","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00052","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount ASC LIMIT 2","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00053","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(stock) FROM products WHERE category = 'kitchen'","strict":false}
+{"category":"correct","error":null,"id":"test-00054","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND score > 20","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00055","lenient":false,"qtype":"sum_or_avg","sql":"SELECT MAX(delay_minutes) FROM flights WHERE origin = 'MAD'","strict":false}
+{"category":"correct","error":null,"id":"test-00056","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years < 9","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00057","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00058","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00059","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE city = 'Berlin'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00060","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND delay < 130","strict":false}
+{"category":"correct","error":null,"id":"test-00061","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(amount) FROM orders WHERE channel = 'phone'","strict":true}
+{"category":"correct","error":null,"id":"test-00062","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 220","strict":true}
+{"category":"correct","error":null,"id":"test-00063","lenient":true,"qtype":"group_by","sql":"SELECT category, COUNT(*) FROM products GROUP BY category","strict":true}
+{"category":"correct","error":null,"id":"test-00064","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00065","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE airline = 'Nordair'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00066","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'LHR' AND delay < 110","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00067","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(delay_minutes) FROM flights WHERE origin = 'MAD'","strict":false}
+{"category":"correct","error":null,"id":"test-00068","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating < 3.7","strict":true}
+{"category":"correct","error":null,"id":"test-00069","lenient":true,"qtype":"group_by","sql":"SELECT category, AVG(price) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00070","lenient":false,"qtype":"top_n","sql":"SELECT name FROM students WHERE score < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00071","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(amount) FROM orders WHERE status = 'cancelled'","strict":true}
+{"category":"correct","error":null,"id":"test-00072","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND age > 21","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00073","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(years) FROM employees WHERE city = 'Paris'","strict":false}
+{"category":"correct","error":null,"id":"test-00074","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 20","strict":true}
+{"category":"correct","error":null,"id":"test-00075","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00076","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00077","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(amount) FROM orders WHERE status = 'delivered'","strict":true}
+{"category":"correct","error":null,"id":"test-00078","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND delay_minutes > 50","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00079","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(delay_minutes) FROM flights WHERE origin = 'MAD'","strict":false}
+{"category":"correct","error":null,"id":"test-00080","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years < 9","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00081","lenient":false,"qtype":"group_by","sql":"SELECT department, COUNT(*) FROM employees GROUP BY department","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00082","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 2","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00083","lenient":false,"qtype":"min_or_max","sql":"SELECT airline, MAX(delay_minutes) FROM flights WHERE airline = 'Nordair'","strict":false}
+{"category":"correct","error":null,"id":"test-00084","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Umbra' AND price < 70","strict":true}
+{"category":"correct","error":null,"id":"test-00085","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'toys'","strict":true}
+{"category":"correct","error":null,"id":"test-00086","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 15","strict":true}
+{"category":"correct","error":null,"id":"test-00087","lenient":true,"qtype":"group_by","sql":"SELECT category, SUM(rating) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00088","lenient":false,"qtype":"top_n","sql":"SELECT name FROM students WHERE score < 3","strict":false}
+{"category":"correct","error":null,"id":"test-00089","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(score) FROM students WHERE campus = 'east'","strict":true}
+{"category":"correct","error":null,"id":"test-00090","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'north' AND age > 23","strict":true}
+{"category":"correct","error":null,"id":"test-00091","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'kitchen'","strict":true}
+{"category":"correct","error":null,"id":"test-00092","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount > 300","strict":true}
+{"category":"correct","error":null,"id":"test-00093","lenient":true,"qtype":"group_by","sql":"SELECT department, MAX(years) FROM employees GROUP BY department","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00094","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 3","strict":false}
+{"category":"correct","error":null,"id":"test-00095","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(quantity) FROM orders WHERE status = 'delivered'","strict":true}
+{"category":"correct","error":null,"id":"test-00096","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Aerolux' AND distance < 2000","strict":true}
+{"category":"correct","error":null,"id":"test-00097","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE major = 'biology'","strict":true}
+{"category":"correct","error":null,"id":"test-00098","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance < 3700","strict":true}
+{"category":"correct","error":null,"id":"test-00099","lenient":true,"qtype":"group_by","sql":"SELECT department, AVG(years) FROM employees GROUP BY department","strict":true}
+{"category":"forbidden","error":"Incorrect number of bindings supplied. The current statement uses 1, and there are 0 supplied.","id":"test-00100","lenient":false,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount < ?","strict":false}
+{"category":"correct","error":null,"id":"test-00101","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE origin = 'FRA'","strict":true}
+{"category":"correct","error":null,"id":"test-00102","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'north' AND score > 30","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00103","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(salary) FROM employees WHERE city = 'London'","strict":false}
+{"category":"correct","error":null,"id":"test-00104","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE price > 190","strict":true}
+{"category":"correct","error":null,"id":"test-00105","lenient":true,"qtype":"group_by","sql":"SELECT department, SUM(salary) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00106","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE quantity IS NOT NULL ORDER BY quantity DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00107","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(rating) FROM products WHERE brand = 'Globex'","strict":true}
+{"category":"correct","error":null,"id":"test-00108","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Nordair' AND distance < 3700","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00109","lenient":false,"qtype":"sum_or_avg","sql":"SELECT MAX(delay_minutes) FROM flights WHERE airline = 'Aerolux'","strict":false}
+{"category":"correct","error":null,"id":"test-00110","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock < 140","strict":true}
+{"category":"correct","error":null,"id":"test-00111","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00112","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE quantity IS NOT NULL ORDER BY quantity DESC LIMIT 3","strict":true}
+{"category":"sql_error","error":"no such column: smallest_rating","id":"test-00113","lenient":false,"qtype":"min_or_max","sql":"SELECT rating FROM products WHERE category = 'toys' AND smallest_rating IS NOT NULL","strict":false}
+{"category":"correct","error":null,"id":"test-00114","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'FRA' AND distance > 2700","strict":true}
+{"category":"correct","error":null,"id":"test-00115","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'garden'","strict":true}
+{"category":"correct","error":null,"id":"test-00116","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 20","strict":true}
+{"category":"correct","error":null,"id":"test-00117","lenient":true,"qtype":"group_by","sql":"SELECT department, AVG(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00118","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE price IS NOT NULL ORDER BY price DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00119","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(score) FROM students WHERE major = 'biology'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00120","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Aerolux' AND delay < 110","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00121","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE department = 'sales'","strict":false}
+{"category":"correct","error":null,"id":"test-00122","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance > 2200","strict":true}
+{"category":"correct","error":null,"id":"test-00123","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(distance) FROM flights GROUP BY airline","strict":true}
+{"category":"forbidden","error":"Incorrect number of bindings supplied. The current statement uses 1, and there are 0 supplied.","id":"test-00124","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes < ?","strict":false}
+{"category":"correct","error":null,"id":"test-00125","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(quantity) FROM orders WHERE status = 'cancelled'","strict":true}
+{"category":"correct","error":null,"id":"test-00126","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'biology' AND age > 25","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00127","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(rating) FROM products WHERE brand = 'Umbra'","strict":false}
+{"category":"correct","error":null,"id":"test-00128","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance > 3500","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00129","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(quantity) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00130","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00131","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(age) FROM students WHERE major = 'economics'","strict":true}
+{"category":"correct","error":null,"id":"test-00132","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'north' AND score < 50","strict":true}
+{"category":"correct","error":null,"id":"test-00133","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(years) FROM employees WHERE department = 'support'","strict":true}
+{"category":"correct","error":null,"id":"test-00134","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE quantity > 11","strict":true}
+{"category":"correct","error":null,"id":"test-00135","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00136","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00137","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(score) FROM students WHERE campus = 'east'","strict":true}
+{"category":"correct","error":null,"id":"test-00138","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Berlin' AND salary < 70000","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00139","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'garden'","strict":false}
+{"category":"correct","error":null,"id":"test-00140","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE price > 240","strict":true}
+{"category":"correct","error":null,"id":"test-00141","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00142","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 5","strict":false}
+{"category":"correct","error":null,"id":"test-00143","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(score) FROM students WHERE major = 'math'","strict":true}
+{"category":"correct","error":null,"id":"test-00144","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'biology' AND age > 27","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00145","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(age) FROM students WHERE campus = 'east'","strict":false}
+{"category":"correct","error":null,"id":"test-00146","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 17","strict":true}
+{"category":"correct","error":null,"id":"test-00147","lenient":true,"qtype":"group_by","sql":"SELECT department, MAX(salary) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00148","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00149","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(delay_minutes) FROM flights WHERE origin = 'CDG'","strict":true}
+{"category":"correct","error":null,"id":"test-00150","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Skyways' AND distance > 2100","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00151","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'kitchen'","strict":false}
+{"category":"correct","error":null,"id":"test-00152","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 14","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00153","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00154","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE price IS NOT NULL ORDER BY price DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00155","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(score) FROM students WHERE campus = 'east'","strict":true}
+{"category":"correct","error":null,"id":"test-00156","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Paris' AND salary < 70000","strict":true}
+{"category":"correct","error":null,"id":"test-00157","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(distance) FROM flights WHERE origin = 'CDG'","strict":true}
+{"category":"correct","error":null,"id":"test-00158","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 90","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00159","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00160","lenient":false,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount < 3","strict":false}
+{"category":"correct","error":null,"id":"test-00161","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE status = 'returned'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00162","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Bluewing' AND delay < 130","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00163","lenient":false,"qtype":"sum_or_avg","sql":"SELECT MAX(distance) FROM flights WHERE airline = 'Skyways'","strict":false}
+{"category":"correct","error":null,"id":"test-00164","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 19","strict":true}
+{"category":"correct","error":null,"id":"test-00165","lenient":true,"qtype":"group_by","sql":"SELECT category, AVG(rating) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00166","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00167","lenient":false,"qtype":"min_or_max","sql":"SELECT department, MAX(years) FROM employees WHERE department = 'support'","strict":false}
+{"category":"correct","error":null,"id":"test-00168","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND score < 60","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00169","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(distance) FROM flights WHERE airline = 'Sunjet'","strict":false}
+{"category":"correct","error":null,"id":"test-00170","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score > 60","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00171","lenient":false,"qtype":"group_by","sql":"SELECT category, SUM(stock) FROM products GROUP BY category","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00172","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"correct","error":null,"id":"test-00173","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE origin = 'CDG'","strict":true}
+{"category":"correct","error":null,"id":"test-00174","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'app' AND quantity < 10","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00175","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(price) FROM products WHERE category = 'kitchen'","strict":false}
+{"category":"correct","error":null,"id":"test-00176","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 80","strict":true}
+{"category":"correct","error":null,"id":"test-00177","lenient":true,"qtype":"group_by","sql":"SELECT department, MAX(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00178","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00179","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(delay_minutes) FROM flights WHERE origin = 'MAD'","strict":true}
+{"category":"correct","error":null,"id":"test-00180","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'FRA' AND distance > 1600","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00181","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(score) FROM students WHERE major = 'biology'","strict":false}
+{"category":"correct","error":null,"id":"test-00182","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE price < 210","strict":true}
+{"category":"correct","error":null,"id":"test-00183","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00184","lenient":false,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount < 3","strict":false}
+{"category":"correct","error":null,"id":"test-00185","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(delay_minutes) FROM flights WHERE origin = 'MAD'","strict":true}
+{"category":"correct","error":null,"id":"test-00186","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND age > 22","strict":true}
+{"category":"correct","error":null,"id":"test-00187","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(years) FROM employees WHERE department = 'support'","strict":true}
+{"category":"correct","error":null,"id":"test-00188","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating > 3.3","strict":true}
+{"category":"correct","error":null,"id":"test-00189","lenient":true,"qtype":"group_by","sql":"SELECT category, COUNT(*) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00190","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE years > 5","strict":false}
+{"category":"correct","error":null,"id":"test-00191","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(salary) FROM employees WHERE city = 'Berlin'","strict":true}
+{"category":"correct","error":null,"id":"test-00192","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'math' AND score > 30","strict":true}
+{"category":"correct","error":null,"id":"test-00193","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE major = 'math'","strict":true}
+{"category":"correct","error":null,"id":"test-00194","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 15","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00195","lenient":false,"qtype":"group_by","sql":"SELECT category, SUM(stock) FROM products GROUP BY category","strict":false}
+{"category":"correct","error":null,"id":"test-00196","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00197","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(amount) FROM orders WHERE status = 'delivered'","strict":true}
+{"category":"correct","error":null,"id":"test-00198","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Paris' AND salary > 80000","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00199","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(years) FROM employees WHERE city = 'Berlin'","strict":false}
+{"category":"correct","error":null,"id":"test-00200","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock < 130","strict":true}
+{"category":"correct","error":null,"id":"test-00201","lenient":true,"qtype":"group_by","sql":"SELECT category, SUM(price) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00202","lenient":false,"qtype":"top_n","sql":"SELECT name FROM students WHERE age IS NOT NULL ORDER BY age DESC LIMIT 5","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00203","lenient":false,"qtype":"min_or_max","sql":"SELECT major FROM students WHERE major = 'physics'","strict":false}
+{"category":"correct","error":null,"id":"test-00204","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'phone' AND quantity > 8","strict":true}
+{"category":"correct","error":null,"id":"test-00205","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE brand = 'Umbra'","strict":true}
+{"category":"correct","error":null,"id":"test-00206","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 280","strict":true}
+{"category":"correct","error":null,"id":"test-00207","lenient":true,"qtype":"group_by","sql":"SELECT department, COUNT(*) FROM employees GROUP BY department","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00208","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE price < '5' ORDER BY price ASC LIMIT 5","strict":false}
+{"category":"correct","error":null,"id":"test-00209","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(salary) FROM employees WHERE department = 'engineering'","strict":true}
+{"category":"correct","error":null,"id":"test-00210","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'biology' AND score > 20","strict":true}
+{"category":"correct","error":null,"id":"test-00211","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE brand = 'Umbra'","strict":true}
+{"category":"correct","error":null,"id":"test-00212","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 400","strict":true}
+{"category":"correct","error":null,"id":"test-00213","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00214","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE years < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00215","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE department = 'engineering'","strict":true}
+{"category":"correct","error":null,"id":"test-00216","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'physics' AND score < 50","strict":true}
+{"category":"correct","error":null,"id":"test-00217","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE department = 'support'","strict":true}
+{"category":"correct","error":null,"id":"test-00218","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 40","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00219","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(quantity) FROM orders GROUP BY status","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00220","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5","strict":false}
+{"category":"correct","error":null,"id":"test-00221","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(salary) FROM employees WHERE city = 'London'","strict":true}
+{"category":"correct","error":null,"id":"test-00222","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND score > 60","strict":true}
+{"category":"correct","error":null,"id":"test-00223","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(quantity) FROM orders WHERE channel = 'store'","strict":true}
+{"category":"correct","error":null,"id":"test-00224","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating < 2.1","strict":true}
+{"category":"correct","error":null,"id":"test-00225","lenient":true,"qtype":"group_by","sql":"SELECT category, SUM(stock) FROM products GROUP BY category","strict":true}
+{"category":"lucky_match","error":null,"id":"test-00226","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE quantity < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00227","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(age) FROM students WHERE campus = 'north'","strict":true}
+{"category":"correct","error":null,"id":"test-00228","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'history' AND age < 27","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00229","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(quantity) FROM orders WHERE status = 'delivered'","strict":false}
+{"category":"correct","error":null,"id":"test-00230","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary < 80000","strict":true}
+{"category":"correct","error":null,"id":"test-00231","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(age) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00232","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00233","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE city = 'London'","strict":true}
+{"category":"correct","error":null,"id":"test-00234","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'phone' AND amount > 260","strict":true}
+{"category":"correct","error":null,"id":"test-00235","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE brand = 'Acme'","strict":true}
+{"category":"correct","error":null,"id":"test-00236","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE quantity < 12","strict":true}
+{"category":"correct","error":null,"id":"test-00237","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00238","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00239","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE status = 'cancelled'","strict":true}
+{"category":"correct","error":null,"id":"test-00240","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND quantity < 13","strict":true}
+{"category":"correct","error":null,"id":"test-00241","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'office'","strict":true}
+{"category":"correct","error":null,"id":"test-00242","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance < 2900","strict":true}
+{"category":"correct","error":null,"id":"test-00243","lenient":true,"qtype":"group_by","sql":"SELECT major, AVG(age) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00244","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00245","lenient":false,"qtype":"min_or_max","sql":"SELECT category, SUM(price) FROM products GROUP BY category","strict":false}
+{"category":"correct","error":null,"id":"test-00246","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'math' AND score > 50","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00247","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'office'","strict":false}
+{"category":"correct","error":null,"id":"test-00248","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount > 220","strict":true}
+{"category":"correct","error":null,"id":"test-00249","lenient":true,"qtype":"group_by","sql":"SELECT major, max(score) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00250","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"correct","error":null,"id":"test-00251","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE status = 'returned'","strict":true}
+{"category":"correct","error":null,"id":"test-00252","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'FCO' AND distance < 3900","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00253","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE city = 'Paris'","strict":false}
+{"category":"correct","error":null,"id":"test-00254","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 140","strict":true}
+{"category":"correct","error":null,"id":"test-00255","lenient":true,"qtype":"group_by","sql":"SELECT department, COUNT(*) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00256","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00257","lenient":false,"qtype":"min_or_max","sql":"SELECT city, MAX(salary) FROM employees WHERE city = 'Rome'","strict":false}
+{"category":"correct","error":null,"id":"test-00258","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE department = 'support' AND salary < 90000","strict":true}
+{"category":"correct","error":null,"id":"test-00259","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(score) FROM students WHERE campus = 'south'","strict":true}
+{"category":"correct","error":null,"id":"test-00260","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock < 130","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00261","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"forbidden","error":"Incorrect number of bindings supplied. The current statement uses 1, and there are 0 supplied.","id":"test-00262","lenient":false,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes < ?","strict":false}
+{"category":"correct","error":null,"id":"test-00263","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE status = 'pending'","strict":true}
+{"category":"correct","error":null,"id":"test-00264","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND age > 26","strict":true}
+{"category":"correct","error":null,"id":"test-00265","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE major = 'math'","strict":true}
+{"category":"correct","error":null,"id":"test-00266","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating < 3.5","strict":true}
+{"category":"correct","error":null,"id":"test-00267","lenient":true,"qtype":"group_by","sql":"SELECT department, AVG(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00268","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 2","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00269","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(age) FROM students WHERE campus = 'south'","strict":false}
+{"category":"correct","error":null,"id":"test-00270","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND amount > 360","strict":true}
+{"category":"correct","error":null,"id":"test-00271","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(price) FROM products WHERE brand = 'Acme'","strict":true}
+{"category":"correct","error":null,"id":"test-00272","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount > 130","strict":true}
+{"category":"correct","error":null,"id":"test-00273","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00274","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 5","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00275","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(stock) FROM products WHERE category = 'kitchen'","strict":false}
+{"category":"correct","error":null,"id":"test-00276","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND score < 30","strict":true}
+{"category":"correct","error":null,"id":"test-00277","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(stock) FROM products WHERE category = 'garden'","strict":true}
+{"category":"correct","error":null,"id":"test-00278","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance < 2600","strict":true}
+{"category":"correct","error":null,"id":"test-00279","lenient":true,"qtype":"group_by","sql":"SELECT airline, SUM(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00280","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 5","strict":false}
+{"category":"correct","error":null,"id":"test-00281","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(age) FROM students WHERE major = 'history'","strict":true}
+{"category":"correct","error":null,"id":"test-00282","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE category = 'toys' AND stock > 170","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00283","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(quantity) FROM orders WHERE channel = 'web'","strict":false}
+{"category":"correct","error":null,"id":"test-00284","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 18","strict":true}
+{"category":"correct","error":null,"id":"test-00285","lenient":true,"qtype":"group_by","sql":"SELECT major, AVG(age) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00286","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 2","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00287","lenient":false,"qtype":"min_or_max","sql":"SELECT rating FROM products WHERE brand = 'Initech'","strict":false}
+{"category":"correct","error":null,"id":"test-00288","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE department = 'marketing' AND salary > 90000","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00289","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(years) FROM employees WHERE department = 'engineering'","strict":false}
+{"category":"correct","error":null,"id":"test-00290","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 140","strict":true}
+{"category":"correct","error":null,"id":"test-00291","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(distance) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00292","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary < 104734","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00293","lenient":false,"qtype":"min_or_max","sql":"SELECT rating FROM products WHERE brand = 'Acme'","strict":false}
+{"category":"correct","error":null,"id":"test-00294","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE department = 'engineering' AND salary < 100000","strict":true}
+{"category":"correct","error":null,"id":"test-00295","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(years) FROM employees WHERE city = 'London'","strict":true}
+{"category":"correct","error":null,"id":"test-00296","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary > 80000","strict":true}
+{"category":"correct","error":null,"id":"test-00297","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(age) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00298","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE price < 3","strict":false}
+{"category":"correct","error":null,"id":"test-00299","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(price) FROM products WHERE category = 'toys'","strict":true}
+{"category":"correct","error":null,"id":"test-00300","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND amount > 140","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00301","lenient":false,"qtype":"sum_or_avg","sql":"SELECT MAX(delay_minutes) FROM flights WHERE airline = 'Skyways'","strict":false}
+{"category":"correct","error":null,"id":"test-00302","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 60","strict":true}
+{"category":"correct","error":null,"id":"test-00303","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(score) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00304","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00305","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(age) FROM students WHERE major = 'economics'","strict":true}
+{"category":"correct","error":null,"id":"test-00306","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'phone' AND amount > 250","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00307","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE city = 'Paris'","strict":false}
+{"category":"correct","error":null,"id":"test-00308","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE age < 25","strict":true}
+{"category":"correct","error":null,"id":"test-00309","lenient":true,"qtype":"group_by","sql":"SELECT category, AVG(rating) FROM products GROUP BY category","strict":true}
+{"category":"correct","error":null,"id":"test-00310","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00311","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(stock) FROM products WHERE category = 'office'","strict":false}
+{"category":"correct","error":null,"id":"test-00312","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND score < 40","strict":true}
+{"category":"correct","error":null,"id":"test-00313","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(rating) FROM products WHERE brand = 'Umbra'","strict":true}
+{"category":"correct","error":null,"id":"test-00314","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 120","strict":true}
+{"category":"correct","error":null,"id":"test-00315","lenient":true,"qtype":"group_by","sql":"SELECT category, MAX(rating) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00316","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE years < 3","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00317","lenient":false,"qtype":"min_or_max","sql":"SELECT rating FROM products WHERE brand = 'Initech'","strict":false}
+{"category":"correct","error":null,"id":"test-00318","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Nordair' AND distance > 1400","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00319","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(score) FROM students WHERE major = 'math'","strict":false}
+{"category":"correct","error":null,"id":"test-00320","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount > 290","strict":true}
+{"category":"correct","error":null,"id":"test-00321","lenient":true,"qtype":"group_by","sql":"SELECT airline, COUNT(*) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00322","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE quantity IS NOT NULL ORDER BY quantity DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00323","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(delay_minutes) FROM flights WHERE airline = 'Skyways'","strict":true}
+{"category":"correct","error":null,"id":"test-00324","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE major = 'history' AND age < 24","strict":true}
+{"category":"lucky_match","error":null,"id":"test-00325","lenient":true,"qtype":"sum_or_avg","sql":"SELECT MAX(distance) FROM flights WHERE airline = 'Skyways'","strict":false}
+{"category":"correct","error":null,"id":"test-00326","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 200","strict":true}
+{"category":"correct","error":null,"id":"test-00327","lenient":true,"qtype":"group_by","sql":"SELECT department, SUM(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00328","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE price IS NOT NULL ORDER BY price DESC LIMIT 3","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00329","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(stock) FROM products WHERE brand = 'Umbra'","strict":false}
+{"category":"correct","error":null,"id":"test-00330","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE city = 'Madrid' AND salary > 50000","strict":true}
+{"category":"correct","error":null,"id":"test-00331","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(years) FROM employees WHERE city = 'Rome'","strict":true}
+{"category":"correct","error":null,"id":"test-00332","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score > 60","strict":true}
+{"category":"correct","error":null,"id":"test-00333","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00334","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE years < 2","strict":false}
+{"category":"correct","error":null,"id":"test-00335","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(salary) FROM employees WHERE department = 'engineering'","strict":true}
+{"category":"correct","error":null,"id":"test-00336","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE category = 'office' AND stock < 350","strict":true}
+{"category":"correct","error":null,"id":"test-00337","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE campus = 'north'","strict":true}
+{"category":"correct","error":null,"id":"test-00338","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock < 200","strict":true}
+{"category":"correct","error":null,"id":"test-00339","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(distance) FROM flights GROUP BY airline","strict":true}
+{"category":"lucky_match","error":null,"id":"test-00340","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 10","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00341","lenient":false,"qtype":"min_or_max","sql":"SELECT SUM(score) FROM students WHERE campus = 'south'","strict":false}
+{"category":"correct","error":null,"id":"test-00342","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND distance < 3400","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00343","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(price) FROM products WHERE category = 'office'","strict":false}
+{"category":"correct","error":null,"id":"test-00344","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes < 100","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00345","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(quantity) FROM orders GROUP BY status","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00346","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary < 3","strict":false}
+{"category":"correct","error":null,"id":"test-00347","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(delay_minutes) FROM flights WHERE origin = 'LHR'","strict":true}
+{"category":"correct","error":null,"id":"test-00348","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND age > 22","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00349","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(amount) FROM orders WHERE status = 'shipped'","strict":false}
+{"category":"correct","error":null,"id":"test-00350","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance > 2700","strict":true}
+{"category":"correct","error":null,"id":"test-00351","lenient":true,"qtype":"group_by","sql":"SELECT category, AVG(rating) FROM products GROUP BY category","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00352","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE price < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00353","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE origin = 'LHR'","strict":true}
+{"category":"correct","error":null,"id":"test-00354","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM employees WHERE department = 'finance' AND years > 12","strict":true}
+{"category":"correct","error":null,"id":"test-00355","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE campus = 'north'","strict":true}
+{"category":"correct","error":null,"id":"test-00356","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary < 100000","strict":true}
+{"category":"correct","error":null,"id":"test-00357","lenient":true,"qtype":"group_by","sql":"SELECT category, COUNT(*) FROM products GROUP BY category","strict":true}
+{"category":"correct","error":null,"id":"test-00358","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00359","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE department = 'marketing'","strict":true}
+{"category":"correct","error":null,"id":"test-00360","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Bluewing' AND delay_minutes > 120","strict":true}
+{"category":"correct","error":null,"id":"test-00361","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(score) FROM students WHERE campus = 'south'","strict":true}
+{"category":"correct","error":null,"id":"test-00362","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary > 70000","strict":true}
+{"category":"correct","error":null,"id":"test-00363","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00364","lenient":false,"qtype":"top_n","sql":"SELECT name FROM students WHERE score < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00365","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(distance) FROM flights WHERE airline = 'Skyways'","strict":true}
+{"category":"correct","error":null,"id":"test-00366","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Acme' AND rating < 2.7","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00367","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(quantity) FROM orders WHERE channel = 'web'","strict":false}
+{"category":"correct","error":null,"id":"test-00368","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 60","strict":true}
+{"category":"correct","error":null,"id":"test-00369","lenient":true,"qtype":"group_by","sql":"SELECT airline, AVG(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00370","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 2","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00371","lenient":false,"qtype":"min_or_max","sql":"SELECT major, SUM(score) FROM students WHERE major = 'physics'","strict":false}
+{"category":"correct","error":null,"id":"test-00372","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'north' AND score < 50","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00373","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(score) FROM students WHERE major = 'math'","strict":false}
+{"category":"correct","error":null,"id":"test-00374","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock < 110","strict":true}
+{"category":"correct","error":null,"id":"test-00375","lenient":true,"qtype":"group_by","sql":"SELECT major, max(score) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00376","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00377","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(age) FROM students WHERE campus = 'south'","strict":true}
+{"category":"correct","error":null,"id":"test-00378","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE status = 'delivered' AND quantity > 13","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00379","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(amount) FROM orders WHERE channel = 'phone'","strict":false}
+{"category":"correct","error":null,"id":"test-00380","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE quantity > 10","strict":true}
+{"category":"correct","error":null,"id":"test-00381","lenient":true,"qtype":"group_by","sql":"SELECT department, SUM(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00382","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00383","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE channel = 'store'","strict":true}
+{"category":"correct","error":null,"id":"test-00384","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Globex' AND rating < 3.7","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00385","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(delay_minutes) FROM flights WHERE origin = 'CDG'","strict":false}
+{"category":"correct","error":null,"id":"test-00386","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary < 90000","strict":true}
+{"category":"correct","error":null,"id":"test-00387","lenient":true,"qtype":"group_by","sql":"SELECT department, SUM(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00388","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00389","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(amount) FROM orders WHERE status = 'cancelled'","strict":true}
+{"category":"correct","error":null,"id":"test-00390","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'phone' AND quantity < 11","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00391","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(age) FROM students WHERE campus = 'north'","strict":false}
+{"category":"correct","error":null,"id":"test-00392","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 14","strict":true}
+{"category":"correct","error":null,"id":"test-00393","lenient":true,"qtype":"group_by","sql":"SELECT airline, AVG(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00394","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00395","lenient":false,"qtype":"min_or_max","sql":"SELECT city, MAX(salary) FROM employees WHERE city = 'Madrid'","strict":false}
+{"category":"correct","error":null,"id":"test-00396","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Bluewing' AND delay_minutes > 40","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00397","lenient":false,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE department = 'sales'","strict":false}
+{"category":"correct","error":null,"id":"test-00398","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE rating > 2.7","strict":true}
+{"category":"correct","error":null,"id":"test-00399","lenient":true,"qtype":"group_by","sql":"SELECT airline, SUM(distance) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00400","lenient":false,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount < 3","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00401","lenient":false,"qtype":"min_or_max","sql":"SELECT city, MAX(years) FROM employees WHERE city = 'Berlin'","strict":false}
+{"category":"sql_error","error":"no such column: delay","id":"test-00402","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'MAD' AND delay > 50","strict":false}
+{"category":"sql_error","error":"no such function: mean","id":"test-00403","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(price) FROM products WHERE category = 'garden'","strict":false}
+{"category":"correct","error":null,"id":"test-00404","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE salary > 110000","strict":true}
+{"category":"correct","error":null,"id":"test-00405","lenient":true,"qtype":"group_by","sql":"SELECT category, COUNT(*) FROM products GROUP BY category","strict":true}
+{"category":"correct","error":null,"id":"test-00406","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00407","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(amount) FROM orders WHERE channel = 'phone'","strict":true}
+{"category":"sql_error","error":"no such column: delay","id":"test-00408","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Nordair' AND delay < 60","strict":false}
+{"category":"correct","error":null,"id":"test-00409","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE campus = 'south'","strict":true}
+{"category":"correct","error":null,"id":"test-00410","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE age < 21","strict":true}
+{"category":"correct","error":null,"id":"test-00411","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(score) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00412","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE price < 5","strict":false}
+{"category":"correct","error":null,"id":"test-00413","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(distance) FROM flights WHERE origin = 'LHR'","strict":true}
+{"category":"correct","error":null,"id":"test-00414","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'web' AND amount > 120","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00415","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(distance) FROM flights WHERE origin = 'LHR'","strict":false}
+{"category":"correct","error":null,"id":"test-00416","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE distance > 3200","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00417","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(quantity) FROM orders GROUP BY status","strict":false}
+{"category":"wrong_result","error":null,"id":"test-00418","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 5","strict":false}
+{"category":"correct","error":null,"id":"test-00419","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE channel = 'store'","strict":true}
+{"category":"correct","error":null,"id":"test-00420","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND distance < 3000","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00421","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(years) FROM employees WHERE city = 'Madrid'","strict":false}
+{"category":"correct","error":null,"id":"test-00422","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 120","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00423","lenient":false,"qtype":"group_by","sql":"SELECT order_id, SUM(amount) FROM orders GROUP BY status","strict":false}
+{"category":"correct","error":null,"id":"test-00424","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00425","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(score) FROM students WHERE major = 'economics'","strict":true}
+{"category":"correct","error":null,"id":"test-00426","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND score > 40","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00427","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(age) FROM students WHERE campus = 'north'","strict":false}
+{"category":"correct","error":null,"id":"test-00428","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 70","strict":true}
+{"category":"correct","error":null,"id":"test-00429","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00430","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00431","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(quantity) FROM orders WHERE status = 'cancelled'","strict":true}
+{"category":"correct","error":null,"id":"test-00432","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Acme' AND stock > 240","strict":true}
+{"category":"correct","error":null,"id":"test-00433","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(rating) FROM products WHERE category = 'toys'","strict":true}
+{"category":"correct","error":null,"id":"test-00434","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE age < 24","strict":true}
+{"category":"correct","error":null,"id":"test-00435","lenient":true,"qtype":"group_by","sql":"SELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00436","lenient":false,"qtype":"top_n","sql":"SELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock DESC LIMIT 3","strict":false}
+{"category":"correct","error":null,"id":"test-00437","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(quantity) FROM orders WHERE status = 'pending'","strict":true}
+{"category":"correct","error":null,"id":"test-00438","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND age > 21","strict":true}
+{"category":"correct","error":null,"id":"test-00439","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(salary) FROM employees WHERE department = 'support'","strict":true}
+{"category":"correct","error":null,"id":"test-00440","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 15","strict":true}
+{"category":"correct","error":null,"id":"test-00441","lenient":true,"qtype":"group_by","sql":"SELECT department, MAX(years) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00442","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00443","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(delay_minutes) FROM flights WHERE origin = 'LHR'","strict":true}
+{"category":"correct","error":null,"id":"test-00444","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE category = 'electronics' AND price > 170","strict":true}
+{"category":"correct","error":null,"id":"test-00445","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(score) FROM students WHERE campus = 'east'","strict":true}
+{"category":"correct","error":null,"id":"test-00446","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock > 290","strict":true}
+{"category":"correct","error":null,"id":"test-00447","lenient":true,"qtype":"group_by","sql":"SELECT major, COUNT(*) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00448","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00449","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE city = 'Berlin'","strict":true}
+{"category":"correct","error":null,"id":"test-00450","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM flights WHERE origin = 'LHR' AND distance < 3600","strict":true}
+{"category":"sql_error","error":"no such function: mean","id":"test-00451","lenient":false,"qtype":"sum_or_avg","sql":"SELECT mean(score) FROM students WHERE campus = 'south'","strict":false}
+{"category":"correct","error":null,"id":"test-00452","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE price < 100","strict":true}
+{"category":"correct","error":null,"id":"test-00453","lenient":true,"qtype":"group_by","sql":"SELECT major, AVG(age) FROM students GROUP BY major","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00454","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary < 39843","strict":false}
+{"category":"correct","error":null,"id":"test-00455","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(age) FROM students WHERE major = 'economics'","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00456","lenient":false,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE stock < 260","strict":false}
+{"category":"correct","error":null,"id":"test-00457","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(rating) FROM products WHERE brand = 'Initech'","strict":true}
+{"category":"correct","error":null,"id":"test-00458","lenient":true,"qtype":"filter","sql":"SELECT order_id FROM orders WHERE amount < 310","strict":true}
+{"category":"correct","error":null,"id":"test-00459","lenient":true,"qtype":"group_by","sql":"SELECT airline, SUM(delay_minutes) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00460","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 3","strict":true}
+{"category":"correct","error":null,"id":"test-00461","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(amount) FROM orders WHERE channel = 'store'","strict":true}
+{"category":"correct","error":null,"id":"test-00462","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND score < 50","strict":true}
+{"category":"correct","error":null,"id":"test-00463","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(age) FROM students WHERE major = 'math'","strict":true}
+{"category":"correct","error":null,"id":"test-00464","lenient":true,"qtype":"filter","sql":"SELECT flight_id FROM flights WHERE delay_minutes > 70","strict":true}
+{"category":"correct","error":null,"id":"test-00465","lenient":true,"qtype":"group_by","sql":"SELECT airline, AVG(distance) FROM flights GROUP BY airline","strict":true}
+{"category":"correct","error":null,"id":"test-00466","lenient":true,"qtype":"top_n","sql":"SELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00467","lenient":false,"qtype":"min_or_max","sql":"SELECT city, MAX(salary) FROM employees WHERE city = 'Paris'","strict":false}
+{"category":"correct","error":null,"id":"test-00468","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND age > 23","strict":true}
+{"category":"correct","error":null,"id":"test-00469","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(amount) FROM orders WHERE channel = 'app'","strict":true}
+{"category":"correct","error":null,"id":"test-00470","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock > 130","strict":true}
+{"category":"correct","error":null,"id":"test-00471","lenient":true,"qtype":"group_by","sql":"SELECT major, AVG(age) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00472","lenient":true,"qtype":"top_n","sql":"SELECT name FROM products WHERE price IS NOT NULL ORDER BY price DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00473","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE department = 'marketing'","strict":true}
+{"category":"correct","error":null,"id":"test-00474","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'east' AND age > 23","strict":true}
+{"category":"correct","error":null,"id":"test-00475","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(price) FROM products WHERE category = 'garden'","strict":true}
+{"category":"correct","error":null,"id":"test-00476","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 13","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00477","lenient":false,"qtype":"group_by","sql":"SELECT department, COUNT(*) FROM employees GROUP BY department","strict":false}
+{"category":"correct","error":null,"id":"test-00478","lenient":true,"qtype":"top_n","sql":"SELECT order_id FROM orders WHERE amount IS NOT NULL ORDER BY amount DESC LIMIT 2","strict":true}
+{"category":"correct","error":null,"id":"test-00479","lenient":true,"qtype":"min_or_max","sql":"SELECT MIN(years) FROM employees WHERE department = 'engineering'","strict":true}
+{"category":"correct","error":null,"id":"test-00480","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE category = 'toys' AND stock < 400","strict":true}
+{"category":"correct","error":null,"id":"test-00481","lenient":true,"qtype":"sum_or_avg","sql":"SELECT SUM(price) FROM products WHERE brand = 'Umbra'","strict":true}
+{"category":"correct","error":null,"id":"test-00482","lenient":true,"qtype":"filter","sql":"SELECT name FROM students WHERE score < 60","strict":true}
+{"category":"correct","error":null,"id":"test-00483","lenient":true,"qtype":"group_by","sql":"SELECT department, SUM(years) FROM employees GROUP BY department","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00484","lenient":false,"qtype":"top_n","sql":"SELECT name FROM employees WHERE years > 5","strict":false}
+{"category":"correct","error":null,"id":"test-00485","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(quantity) FROM orders WHERE status = 'pending'","strict":true}
+{"category":"correct","error":null,"id":"test-00486","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM orders WHERE channel = 'web' AND quantity > 9","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00487","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(distance) FROM flights WHERE airline = 'Aerolux'","strict":false}
+{"category":"correct","error":null,"id":"test-00488","lenient":true,"qtype":"filter","sql":"SELECT name FROM products WHERE stock > 270","strict":true}
+{"category":"correct","error":null,"id":"test-00489","lenient":true,"qtype":"group_by","sql":"SELECT major, SUM(score) FROM students GROUP BY major","strict":true}
+{"category":"correct","error":null,"id":"test-00490","lenient":true,"qtype":"top_n","sql":"SELECT name FROM students WHERE score IS NOT NULL ORDER BY score DESC LIMIT 5","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00491","lenient":false,"qtype":"min_or_max","sql":"SELECT airline, MIN(distance) FROM flights WHERE airline = 'Bluewing'","strict":false}
+{"category":"correct","error":null,"id":"test-00492","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM students WHERE campus = 'south' AND age < 21","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00493","lenient":false,"qtype":"sum_or_avg","sql":"SELECT department, AVG(salary) FROM employees WHERE department = 'engineering'","strict":false}
+{"category":"correct","error":null,"id":"test-00494","lenient":true,"qtype":"filter","sql":"SELECT name FROM employees WHERE years > 15","strict":true}
+{"category":"correct","error":null,"id":"test-00495","lenient":true,"qtype":"group_by","sql":"SELECT department, COUNT(*) FROM employees GROUP BY department","strict":true}
+{"category":"correct","error":null,"id":"test-00496","lenient":true,"qtype":"top_n","sql":"SELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary DESC LIMIT 5","strict":true}
+{"category":"correct","error":null,"id":"test-00497","lenient":true,"qtype":"min_or_max","sql":"SELECT MAX(quantity) FROM orders WHERE status = 'shipped'","strict":true}
+{"category":"correct","error":null,"id":"test-00498","lenient":true,"qtype":"count","sql":"SELECT COUNT(*) FROM products WHERE brand = 'Umbra' AND rating < 3.6","strict":true}
+{"category":"wrong_result","error":null,"id":"test-00499","lenient":false,"qtype":"sum_or_avg","sql":"SELECT airline, SUM(distance) FROM flights WHERE airline = 'Bluewing'","strict":false}

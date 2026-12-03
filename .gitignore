@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated data (rebuilt from a seed with scripts/generate_data.py)
+data/
+
+# Model weights, adapters and checkpoints
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# Results: keep small summaries and plots, ignore anything large
+results/raw/
+results/**/samples*.jsonl
+results/**/*.parquet
+
+# Experiment trackers and caches
+wandb/
+runs/
+.cache/
+hf_cache/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets*
+token*.txt
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,100 @@
+{
+  "data": {
+    "test_sha256": "9eebed656a02439e45c682816b57046878a078e51ac1859503c2b1aedf96a6a5",
+    "train_answers_sha256": "142d72ce7c8eb28d5a8eede2b882f8cbcaf70732b1ea608c921f83f05567d4a6"
+  },
+  "greedy_eval": {
+    "hit_limit": 0,
+    "questions": 64,
+    "seconds": 21.388707902999613,
+    "seconds_per_question": 0.33419856098436895
+  },
+  "load_s": 17.88458343000002,
+  "model": {
+    "device": "Tesla T4",
+    "dtype": "float16",
+    "loader": "causal_lm",
+    "name": "HuggingFaceTB/SmolLM2-360M-Instruct"
+  },
+  "projection": {
+    "budget_hours": 3.0,
+    "rl_run_hours": 1.4577334099973798,
+    "rl_steps_hours": 1.4020336498333184,
+    "test_eval_hours": 0.04641646680338458,
+    "validation_hours": 0.055699760164061494,
+    "within_budget": true
+  },
+  "provenance": {
+    "configs": [
+      "configs/models.toml",
+      "configs/timing.toml",
+      "configs/eval.toml",
+      "configs/runner.toml"
+    ],
+    "git_commit": "8da31f2c1137458a0cda3ddbb914f9b11b6999f8",
+    "git_dirty": true,
+    "packages": {
+      "mistral-common": "1.13.1",
+      "peft": "0.22.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0"
+    },
+    "python": "3.13.16",
+    "sqlite": "3.45.1"
+  },
+  "rl_step": {
+    "median": {
+      "reward_s": 0.013488651999978174,
+      "rollout_s": 12.934036174000084,
+      "update_s": 3.8768789719997585
+    },
+    "peak_memory_gb": 1.697559552,
+    "step_s": 16.82440379799982,
+    "steps": [
+      {
+        "hit_limit": 4,
+        "lenient": 14,
+        "reply_tokens_mean": 63,
+        "reward_s": 0.018998144999841315,
+        "rollout_s": 12.754003115999694,
+        "sequences": 32,
+        "update_s": 3.613559466999959,
+        "valid_sql": 24,
+        "warmup": true
+      },
+      {
+        "hit_limit": 7,
+        "lenient": 7,
+        "reply_tokens_mean": 72.15625,
+        "reward_s": 0.014391132000127982,
+        "rollout_s": 12.934036174000084,
+        "sequences": 32,
+        "update_s": 4.120962102999783,
+        "valid_sql": 23,
+        "warmup": false
+      },
+      {
+        "hit_limit": 10,
+        "lenient": 6,
+        "reply_tokens_mean": 83.28125,
+        "reward_s": 0.013488651999978174,
+        "rollout_s": 13.137997583000015,
+        "sequences": 32,
+        "update_s": 3.8768789719997585,
+        "valid_sql": 21,
+        "warmup": false
+      },
+      {
+        "hit_limit": 5,
+        "lenient": 6,
+        "reply_tokens_mean": 70.5,
+        "reward_s": 0.012803642000108084,
+        "rollout_s": 12.179345597000065,
+        "sequences": 32,
+        "update_s": 3.764009169000019,
+        "valid_sql": 20,
+        "warmup": false
+      }
+    ]
+  }
+}

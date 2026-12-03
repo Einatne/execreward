@@ -1,0 +1,500 @@
+{"hit_limit":false,"id":"train_answers-00000","prompt_tokens":194,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE major = 'biology' AND score < 50;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00001","prompt_tokens":216,"reply":"```sql\nSELECT AVG(quantity) FROM orders WHERE channel = 'store';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00002","prompt_tokens":192,"reply":"```sql\nSELECT name FROM employees WHERE salary > 80000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00003","prompt_tokens":197,"reply":"```sql\nSELECT MAX(salary) FROM departments WHERE department = ' finance';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00004","prompt_tokens":243,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 3;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00005","prompt_tokens":194,"reply":"```sql\nSELECT MAX(age) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00006","prompt_tokens":252,"reply":"```sql\nSELECT category, rating FROM products WHERE category = 'garden' AND rating > 3.7;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00007","prompt_tokens":246,"reply":"```sql\nSELECT rating FROM products WHERE category = 'electronics';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00008","prompt_tokens":238,"reply":"```sql\nSELECT name FROM products WHERE rating >= 3.4;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00009","prompt_tokens":196,"reply":"```sql\nSELECT AVG(salary) FROM departments WHERE name = 'engineering';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00010","prompt_tokens":248,"reply":"```sql\nSELECT name FROM products WHERE price < 2;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00011","prompt_tokens":218,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights WHERE airline = 'Sunjet';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00012","prompt_tokens":207,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'London' AND salary > 120000;\n```","reply_tokens":30}
+{"hit_limit":false,"id":"train_answers-00013","prompt_tokens":206,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00014","prompt_tokens":222,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity < 9;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00015","prompt_tokens":190,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00016","prompt_tokens":222,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > 141.51;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00017","prompt_tokens":245,"reply":"```sql\nSELECT MIN(price) FROM products WHERE category = 'kitchen';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00018","prompt_tokens":209,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering' AND years < 12;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00019","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'pending';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00020","prompt_tokens":218,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 120;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00021","prompt_tokens":192,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'economics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00022","prompt_tokens":197,"reply":"```sql\nSELECT name FROM students WHERE age = 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00023","prompt_tokens":244,"reply":"```sql\nSELECT MAX(stock) FROM products WHERE brand = 'Initech';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00024","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'math' AND age > 25;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00025","prompt_tokens":198,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Paris';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00026","prompt_tokens":190,"reply":"```sql\nSELECT name FROM students WHERE age > 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00027","prompt_tokens":236,"reply":"```sql\nSELECT AVG(stock) FROM products GROUP BY category;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00028","prompt_tokens":194,"reply":"```sql\nSELECT name FROM students WHERE score < 3;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00029","prompt_tokens":195,"reply":"```sql\nSELECT MAX(age) FROM students WHERE major = 'economics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00030","prompt_tokens":225,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'pending' AND amount < 230;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00031","prompt_tokens":249,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00032","prompt_tokens":225,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 330;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00033","prompt_tokens":190,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00034","prompt_tokens":245,"reply":"```sql\nSELECT name FROM products WHERE price < 2;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00035","prompt_tokens":243,"reply":"```sql\nSELECT MIN(price) FROM products WHERE brand = 'Umbra';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00036","prompt_tokens":199,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east' AND score < 80;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00037","prompt_tokens":229,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00038","prompt_tokens":216,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 350;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00039","prompt_tokens":200,"reply":"```sql\nSELECT department, MAX(years) FROM employees GROUP BY department;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00040","prompt_tokens":197,"reply":"```sql\nSELECT name FROM students WHERE score = '24';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00041","prompt_tokens":196,"reply":"```sql\nSELECT MIN(score) FROM students WHERE campus = 'north';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00042","prompt_tokens":211,"reply":"```sql\nSELECT name, department, years, COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00043","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Madrid';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00044","prompt_tokens":242,"reply":"```sql\nSELECT name FROM products WHERE price < 220;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00045","prompt_tokens":229,"reply":"```sql\nSELECT stock FROM products WHERE category = 'office';\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00046","prompt_tokens":242,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00047","prompt_tokens":237,"reply":"```sql\nSELECT MAX(stock) FROM products WHERE category = 'toys';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00048","prompt_tokens":252,"reply":"```sql\nSELECT category, stock FROM products WHERE category = 'kitchen' AND stock < 320;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00049","prompt_tokens":249,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE brand = 'Initech';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00050","prompt_tokens":209,"reply":"```sql\nSELECT name FROM employees WHERE salary < 120000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00051","prompt_tokens":235,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'office';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00052","prompt_tokens":221,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights GROUP BY flight_id;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00053","prompt_tokens":220,"reply":"```sql\nSELECT MIN(amount) FROM orders WHERE channel = 'web';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00054","prompt_tokens":246,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'kitchen' AND price < 160;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00055","prompt_tokens":247,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Globex';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00056","prompt_tokens":236,"reply":"```sql\nSELECT name FROM products WHERE stock < 340;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00057","prompt_tokens":190,"reply":"```sql\nSELECT AVG(age) FROM students WHERE major = 'physics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00058","prompt_tokens":204,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00059","prompt_tokens":241,"reply":"```sql\nSELECT price FROM products WHERE category = 'toys' ORDER BY price ASC LIMIT 1;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00060","prompt_tokens":236,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE delay_minutes > 100;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00061","prompt_tokens":199,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'marketing';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00062","prompt_tokens":204,"reply":"```sql\nSELECT name FROM employees WHERE salary > 90000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00063","prompt_tokens":214,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE status = 'delivered';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00064","prompt_tokens":215,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00065","prompt_tokens":225,"reply":"```sql\nSELECT MAX(distance) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00066","prompt_tokens":214,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'finance';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00067","prompt_tokens":199,"reply":"```sql\nSELECT AVG(years) FROM employees WHERE department = 'sales';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00068","prompt_tokens":195,"reply":"```sql\nSELECT name FROM students WHERE score > 40;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00069","prompt_tokens":195,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00070","prompt_tokens":222,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00071","prompt_tokens":228,"reply":"```sql\nSELECT airline, MIN(delay_minutes) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00072","prompt_tokens":230,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE origin = 'FRA' AND distance < 3900;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00073","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'web';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00074","prompt_tokens":241,"reply":"```sql\nSELECT name FROM products WHERE price > 220;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00075","prompt_tokens":197,"reply":"```sql\nSELECT AVG(years_of_service) FROM employees GROUP BY department;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00076","prompt_tokens":206,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity IS NOT NULL ORDER BY amount ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00077","prompt_tokens":225,"reply":"```sql\nSELECT rating FROM products WHERE category = 'office';\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00078","prompt_tokens":200,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE major = 'history';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00079","prompt_tokens":245,"reply":"```sql\nSELECT AVG(price) FROM products WHERE category = 'electronics';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00080","prompt_tokens":234,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 110;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00081","prompt_tokens":218,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00082","prompt_tokens":231,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 3;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00083","prompt_tokens":246,"reply":"```sql\nSELECT price FROM products WHERE brand = 'Umbra';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00084","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'store' AND amount < 260;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00085","prompt_tokens":239,"reply":"```sql\nSELECT AVG(price) FROM products WHERE brand = 'Acme';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00086","prompt_tokens":209,"reply":"```sql\nSELECT name FROM employees WHERE salary < 70000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00087","prompt_tokens":189,"reply":"```sql\nSELECT AVG(score) FROM students WHERE major = 'physics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00088","prompt_tokens":207,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00089","prompt_tokens":225,"reply":"```sql\nSELECT airline, MIN(delay_minutes) FROM flights WHERE airline = 'Bluewing';\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00090","prompt_tokens":234,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00091","prompt_tokens":226,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00092","prompt_tokens":194,"reply":"```sql\nSELECT name FROM students WHERE age < 25;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00093","prompt_tokens":190,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00094","prompt_tokens":225,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00095","prompt_tokens":245,"reply":"```sql\nSELECT rating FROM products WHERE category = 'toys' ORDER BY rating ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00096","prompt_tokens":201,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'north' AND score < 80;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00097","prompt_tokens":223,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights WHERE airline = 'Sunjet';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00098","prompt_tokens":196,"reply":"```sql\nSELECT name FROM students WHERE age < 27;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00099","prompt_tokens":188,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'economics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00100","prompt_tokens":236,"reply":"```sql\nSELECT name FROM products WHERE stock = 2;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00101","prompt_tokens":192,"reply":"```sql\nSELECT MIN(age) FROM students WHERE campus = 'east';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00102","prompt_tokens":222,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'phone' AND quantity > 13;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00103","prompt_tokens":193,"reply":"```sql\nSELECT AVG(years_of_service) FROM employees WHERE department = 'support';\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00104","prompt_tokens":241,"reply":"```sql\nSELECT name FROM products WHERE price < 100;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00105","prompt_tokens":211,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00106","prompt_tokens":205,"reply":"```sql\nSELECT name FROM employees WHERE years > 2;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00107","prompt_tokens":246,"reply":"```sql\nSELECT rating FROM products WHERE category = 'office';\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00108","prompt_tokens":218,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'app' AND amount > 200;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00109","prompt_tokens":200,"reply":"```sql\nSELECT AVG(years) FROM employees WHERE city = 'Rome';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00110","prompt_tokens":243,"reply":"```sql\nSELECT name FROM products WHERE price < 110;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00111","prompt_tokens":210,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'purchased';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00112","prompt_tokens":215,"reply":"```sql\nSELECT order_id FROM orders WHERE min_amount = 381.02;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00113","prompt_tokens":223,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights WHERE origin = 'MAD';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00114","prompt_tokens":210,"reply":"```sql\nSELECT name, department, salary FROM employees WHERE department = 'sales';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00115","prompt_tokens":192,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00116","prompt_tokens":229,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance > 3500;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00117","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00118","prompt_tokens":203,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00119","prompt_tokens":221,"reply":"```sql\nSELECT airline, MIN(delay_minutes) FROM flights WHERE origin = 'FRA';\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00120","prompt_tokens":247,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Umbra' AND price > 160;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00121","prompt_tokens":203,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'support';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00122","prompt_tokens":218,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > 320;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00123","prompt_tokens":190,"reply":"```sql\nSELECT MAX(age) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00124","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE score < 40;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00125","prompt_tokens":227,"reply":"```sql\nSELECT price FROM products WHERE brand = 'Initech';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00126","prompt_tokens":193,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering' AND years_of_service > 17;\n```","reply_tokens":30}
+{"hit_limit":false,"id":"train_answers-00127","prompt_tokens":196,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00128","prompt_tokens":201,"reply":"```sql\nSELECT name FROM students WHERE age > 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00129","prompt_tokens":218,"reply":"```sql\nSELECT airline, AVG(distance) FROM flights GROUP BY airline;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00130","prompt_tokens":246,"reply":"```sql\nSELECT name FROM products WHERE price < '123.93';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00131","prompt_tokens":218,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00132","prompt_tokens":215,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped' AND quantity > 11;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00133","prompt_tokens":195,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00134","prompt_tokens":246,"reply":"```sql\nSELECT name FROM products WHERE price < 180;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00135","prompt_tokens":219,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00136","prompt_tokens":239,"reply":"```sql\nSELECT name FROM products WHERE price < '4.6';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00137","prompt_tokens":238,"reply":"```sql\nSELECT MAX(stock) FROM products WHERE brand = 'Umbra';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00138","prompt_tokens":212,"reply":"```sql\nSELECT name, department, salary FROM employees WHERE department = 'finance';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00139","prompt_tokens":244,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE brand = 'Globex';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00140","prompt_tokens":247,"reply":"```sql\nSELECT name FROM products WHERE rating > 3.4;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00141","prompt_tokens":205,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'pending';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00142","prompt_tokens":222,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity > 2;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00143","prompt_tokens":198,"reply":"```sql\nSELECT MAX(years) FROM employees WHERE city = 'London';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00144","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'north' AND score > 30;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00145","prompt_tokens":238,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Globex';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00146","prompt_tokens":237,"reply":"```sql\nSELECT name FROM products WHERE stock > 150;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00147","prompt_tokens":210,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'delivered';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00148","prompt_tokens":188,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 2;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00149","prompt_tokens":197,"reply":"```sql\nSELECT MIN(score) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00150","prompt_tokens":201,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE campus = 'south';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00151","prompt_tokens":219,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00152","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE age > 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00153","prompt_tokens":235,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'toys';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00154","prompt_tokens":221,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00155","prompt_tokens":227,"reply":"```sql\nSELECT MIN(delay_minutes) FROM flights WHERE origin = 'LHR';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00156","prompt_tokens":243,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Globex' AND stock < 290;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00157","prompt_tokens":217,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00158","prompt_tokens":197,"reply":"```sql\nSELECT name FROM students WHERE score > 40;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00159","prompt_tokens":207,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'pending';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00160","prompt_tokens":228,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 2;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00161","prompt_tokens":199,"reply":"```sql\nSELECT MIN(years) FROM employees WHERE city = 'Paris';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00162","prompt_tokens":209,"reply":"```sql\nSELECT department, salary, count(*) FROM employees WHERE department = 'support' AND salary > 50000;\n```","reply_tokens":32}
+{"hit_limit":false,"id":"train_answers-00163","prompt_tokens":191,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00164","prompt_tokens":230,"reply":"```sql\nSELECT flight_id, AVG(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00165","prompt_tokens":221,"reply":"```sql\nSELECT airline, AVG(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00166","prompt_tokens":220,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00167","prompt_tokens":214,"reply":"```sql\nSELECT MIN(quantity) FROM orders WHERE channel = 'web';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00168","prompt_tokens":188,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'north' AND score < 70;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00169","prompt_tokens":217,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'web';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00170","prompt_tokens":246,"reply":"```sql\nSELECT name FROM products WHERE price < 120;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00171","prompt_tokens":212,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00172","prompt_tokens":214,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00173","prompt_tokens":195,"reply":"```sql\nSELECT score FROM students WHERE campus = 'south';\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00174","prompt_tokens":230,"reply":"```sql\nSELECT flight_id, COUNT(*) FROM flights WHERE origin = 'FRA' AND delay_minutes < 90;\n```","reply_tokens":33}
+{"hit_limit":false,"id":"train_answers-00175","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Madrid';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00176","prompt_tokens":222,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > 110;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00177","prompt_tokens":242,"reply":"```sql\nSELECT AVG(stock) FROM categories WHERE category = 'tech';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00178","prompt_tokens":199,"reply":"```sql\nSELECT name FROM employees WHERE years < 2;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00179","prompt_tokens":217,"reply":"```sql\nSELECT MAX(quantity) FROM orders WHERE status = 'returned';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00180","prompt_tokens":234,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights WHERE airline = 'Bluewing' AND delay_minutes < 120;\n```","reply_tokens":32}
+{"hit_limit":false,"id":"train_answers-00181","prompt_tokens":248,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE brand = 'Initech';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00182","prompt_tokens":228,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance > 2900;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00183","prompt_tokens":196,"reply":"```sql\nSELECT MAX(score) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00184","prompt_tokens":225,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 2;\n```","reply_tokens":31}
+{"hit_limit":false,"id":"train_answers-00185","prompt_tokens":245,"reply":"```sql\nSELECT rating FROM products WHERE category = 'toys' ORDER BY rating ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00186","prompt_tokens":246,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Globex' AND price > 80;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00187","prompt_tokens":207,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Madrid';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00188","prompt_tokens":208,"reply":"```sql\nSELECT name FROM employees WHERE salary > 110000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00189","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'math';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00190","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE score < 30;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00191","prompt_tokens":225,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights WHERE origin = 'FCO';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00192","prompt_tokens":193,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'north' AND age < 22;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00193","prompt_tokens":227,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights WHERE origin = 'FRA';\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00194","prompt_tokens":197,"reply":"```sql\nSELECT name FROM students WHERE score > 30;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00195","prompt_tokens":215,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00196","prompt_tokens":221,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00197","prompt_tokens":221,"reply":"```sql\nSELECT MIN(quantity) FROM orders WHERE status = 'shipped';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00198","prompt_tokens":227,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND distance < 2100;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00199","prompt_tokens":236,"reply":"```sql\nSELECT AVG(price) FROM products WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00200","prompt_tokens":240,"reply":"```sql\nSELECT name FROM products WHERE rating < 2.2;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00201","prompt_tokens":194,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00202","prompt_tokens":209,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00203","prompt_tokens":204,"reply":"```sql\nSELECT MAX(salary) FROM employees WHERE city = 'Paris';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00204","prompt_tokens":212,"reply":"```sql\nSELECT name, department, salary, years FROM employees WHERE department = 'engineering';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00205","prompt_tokens":222,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE origin = 'FRA';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00206","prompt_tokens":216,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00207","prompt_tokens":194,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00208","prompt_tokens":248,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 2;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00209","prompt_tokens":196,"reply":"```sql\nSELECT MAX(age) FROM students WHERE campus = 'north';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00210","prompt_tokens":243,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Umbra' AND price > 60;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00211","prompt_tokens":226,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00212","prompt_tokens":218,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity > 9;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00213","prompt_tokens":222,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00214","prompt_tokens":240,"reply":"```sql\nSELECT name FROM products WHERE price > 30;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00215","prompt_tokens":191,"reply":"```sql\nSELECT AVG(age) FROM students WHERE major = 'physics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00216","prompt_tokens":230,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00217","prompt_tokens":205,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'marketing';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00218","prompt_tokens":201,"reply":"```sql\nSELECT name FROM students WHERE age > 23;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00219","prompt_tokens":238,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'office';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00220","prompt_tokens":199,"reply":"```sql\nSELECT name FROM students WHERE score = 24.8;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00221","prompt_tokens":222,"reply":"```sql\nSELECT MIN(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00222","prompt_tokens":250,"reply":"```sql\nSELECT category, price FROM products WHERE category = 'kitchen' AND price > 70;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00223","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00224","prompt_tokens":208,"reply":"```sql\nSELECT name FROM employees WHERE salary > 110000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00225","prompt_tokens":203,"reply":"```sql\nSELECT MAX(salary) FROM departments WHERE department = 'engineering';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00226","prompt_tokens":200,"reply":"```sql\nSELECT name FROM employees WHERE salary = '125404';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00227","prompt_tokens":201,"reply":"```sql\nSELECT MIN(salary) FROM employees WHERE city = 'London';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00228","prompt_tokens":231,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE airline = 'Aerolux' AND distance < 2900;\n```","reply_tokens":31}
+{"hit_limit":false,"id":"train_answers-00229","prompt_tokens":193,"reply":"```sql\nSELECT AVG(score) FROM students WHERE campus = 'north';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00230","prompt_tokens":197,"reply":"```sql\nSELECT name FROM students WHERE score > 80;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00231","prompt_tokens":241,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'electronics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00232","prompt_tokens":241,"reply":"```sql\nSELECT name FROM products WHERE rating IS NOT NULL ORDER BY rating ASC LIMIT 2;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00233","prompt_tokens":218,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE channel = 'phone';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00234","prompt_tokens":247,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Umbra' AND stock > 220;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00235","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'history';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00236","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE score < 30;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00237","prompt_tokens":212,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00238","prompt_tokens":241,"reply":"```sql\nSELECT name FROM products WHERE stock = '2.9';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00239","prompt_tokens":244,"reply":"```sql\nSELECT stock FROM products WHERE brand = 'Globex';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00240","prompt_tokens":230,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00241","prompt_tokens":247,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE brand = 'Umbra';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00242","prompt_tokens":227,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights WHERE distance < 2900;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00243","prompt_tokens":192,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'sales';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00244","prompt_tokens":222,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes < 3;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00245","prompt_tokens":240,"reply":"```sql\nSELECT rating FROM products WHERE category = 'kitchen';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00246","prompt_tokens":216,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'cancelled' AND amount < 250;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00247","prompt_tokens":190,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'history';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00248","prompt_tokens":209,"reply":"```sql\nSELECT name FROM employees WHERE salary > 90000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00249","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'garden';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00250","prompt_tokens":236,"reply":"```sql\nSELECT name FROM products WHERE stock = '5';\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00251","prompt_tokens":196,"reply":"```sql\nSELECT MAX(score) FROM students WHERE major = 'math';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00252","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'web' AND quantity < 8;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00253","prompt_tokens":239,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Acme';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00254","prompt_tokens":208,"reply":"```sql\nSELECT name FROM employees WHERE years > 22;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00255","prompt_tokens":214,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00256","prompt_tokens":201,"reply":"```sql\nSELECT name FROM employees WHERE years < 3;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00257","prompt_tokens":194,"reply":"```sql\nSELECT MAX(salary) FROM employees WHERE city = 'Berlin';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00258","prompt_tokens":202,"reply":"```sql\nSELECT name, MAIN, COUNT(*) FROM students WHERE MAIN = 'physics' AND age < 23;\n```","reply_tokens":32}
+{"hit_limit":false,"id":"train_answers-00259","prompt_tokens":230,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE category = 'office';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00260","prompt_tokens":193,"reply":"```sql\nSELECT name FROM students WHERE score > 40;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00261","prompt_tokens":194,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00262","prompt_tokens":234,"reply":"```sql\nSELECT name FROM products WHERE price < ?;\n```","reply_tokens":15}
+{"hit_limit":false,"id":"train_answers-00263","prompt_tokens":240,"reply":"```sql\nSELECT price FROM products WHERE brand = 'Acme';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00264","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE origin = 'MAD' AND distance > 3000;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00265","prompt_tokens":220,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE channel = 'phone';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00266","prompt_tokens":246,"reply":"```sql\nSELECT name FROM products WHERE price > 120;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00267","prompt_tokens":243,"reply":"```sql\nSELECT AVG(rating) FROM products GROUP BY category;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00268","prompt_tokens":243,"reply":"```sql\nSELECT name FROM products WHERE price > 300.0;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00269","prompt_tokens":238,"reply":"```sql\nSELECT rating FROM products WHERE brand = 'Initech';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00270","prompt_tokens":201,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE major = 'economics';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00271","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'store';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00272","prompt_tokens":226,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 120;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00273","prompt_tokens":190,"reply":"```sql\nSELECT department, MAX(years) FROM employees GROUP BY department;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00274","prompt_tokens":240,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 2;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00275","prompt_tokens":219,"reply":"```sql\nSELECT MAX(distance) FROM flights WHERE airline = 'Skyways';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00276","prompt_tokens":253,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'kitchen' AND stock < 280;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00277","prompt_tokens":231,"reply":"```sql\nSELECT AVG(delay_minutes) FROM flights WHERE origin = 'CDG';\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00278","prompt_tokens":210,"reply":"```sql\nSELECT name FROM employees WHERE salary < 130000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00279","prompt_tokens":242,"reply":"```sql\nSELECT AVG(rating) FROM categories WHERE category = 'warehouse';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00280","prompt_tokens":224,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00281","prompt_tokens":209,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00282","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped' AND amount < 370;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00283","prompt_tokens":224,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights WHERE origin = 'FCO';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00284","prompt_tokens":242,"reply":"```sql\nSELECT name FROM products WHERE price > 120;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00285","prompt_tokens":223,"reply":"```sql\nSELECT price FROM products WHERE category = 'toy' OR category = 'hobby';\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00286","prompt_tokens":206,"reply":"```sql\nSELECT name FROM employees WHERE years > 5;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00287","prompt_tokens":214,"reply":"```sql\nSELECT AVG(quantity) FROM orders WHERE channel = 'web';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00288","prompt_tokens":205,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'London' AND years = 12;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00289","prompt_tokens":196,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00290","prompt_tokens":228,"reply":"```sql\nSELECT flight_id, AVG(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00291","prompt_tokens":217,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE status = 'pending';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00292","prompt_tokens":194,"reply":"```sql\nSELECT name FROM students WHERE score = '2.6';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00293","prompt_tokens":196,"reply":"```sql\nSELECT MAX(score) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00294","prompt_tokens":203,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE major = 'history';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00295","prompt_tokens":207,"reply":"```sql\nSELECT AVG(years) FROM employees WHERE city = 'Paris';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00296","prompt_tokens":202,"reply":"```sql\nSELECT name FROM employees WHERE years < 14;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00297","prompt_tokens":203,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'delivered';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00298","prompt_tokens":229,"reply":"```sql\nSELECT flight_id, MAX(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00299","prompt_tokens":217,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE channel = 'store';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00300","prompt_tokens":218,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'delivered' AND amount < 340;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00301","prompt_tokens":231,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00302","prompt_tokens":229,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00303","prompt_tokens":207,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00304","prompt_tokens":224,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00305","prompt_tokens":223,"reply":"```sql\nSELECT MIN(distance) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00306","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE origin = 'CDG' AND delay_minutes < 60;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00307","prompt_tokens":241,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE brand = 'Initech';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00308","prompt_tokens":223,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 110;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00309","prompt_tokens":221,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00310","prompt_tokens":228,"reply":"```sql\nSELECT flight_id, AVG(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00311","prompt_tokens":197,"reply":"```sql\nSELECT MAX(score) FROM students WHERE campus = 'north';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00312","prompt_tokens":205,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE major = 'economics';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00313","prompt_tokens":198,"reply":"```sql\nSELECT AVG(score) FROM students WHERE campus = 'south';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00314","prompt_tokens":200,"reply":"```sql\nSELECT name FROM students WHERE age < 23;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00315","prompt_tokens":221,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00316","prompt_tokens":223,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 5;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00317","prompt_tokens":244,"reply":"```sql\nSELECT MAX(rating) FROM products WHERE category = 'electronics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00318","prompt_tokens":221,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'pending' AND quantity > 5;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00319","prompt_tokens":196,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00320","prompt_tokens":219,"reply":"```sql\nSELECT order_id, COUNT(*) FROM orders WHERE quantity > 8;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00321","prompt_tokens":209,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00322","prompt_tokens":206,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 3;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00323","prompt_tokens":246,"reply":"```sql\nSELECT rating FROM products WHERE brand = 'Umbra';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00324","prompt_tokens":198,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'north' AND score > 20;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00325","prompt_tokens":240,"reply":"```sql\nSELECT AVG(stock) FROM products WHERE category = 'garden';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00326","prompt_tokens":217,"reply":"```sql\nSELECT order_id, COUNT(*) FROM orders WHERE quantity > 9;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00327","prompt_tokens":191,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'support';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00328","prompt_tokens":229,"reply":"```sql\nSELECT name FROM products WHERE price > ?;\n```","reply_tokens":15}
+{"hit_limit":false,"id":"train_answers-00329","prompt_tokens":219,"reply":"```sql\nSELECT MAX(quantity) FROM orders WHERE channel = 'web';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00330","prompt_tokens":191,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east' AND score > 70;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00331","prompt_tokens":203,"reply":"```sql\nSELECT AVG(years) FROM employees WHERE city = 'Madrid';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00332","prompt_tokens":207,"reply":"```sql\nSELECT name FROM employees WHERE salary < 120000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00333","prompt_tokens":220,"reply":"```sql\nSELECT airline, AVG(distance) FROM flights GROUP BY airline;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00334","prompt_tokens":240,"reply":"```sql\nSELECT name FROM products WHERE stock IS NOT NULL ORDER BY stock ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00335","prompt_tokens":218,"reply":"```sql\nSELECT MAX(quantity) FROM orders WHERE status = 'returned';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00336","prompt_tokens":195,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east' AND age < 23;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00337","prompt_tokens":226,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00338","prompt_tokens":231,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 60;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00339","prompt_tokens":229,"reply":"```sql\nSELECT MAX(price) FROM categories WHERE category = 'kitchen';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00340","prompt_tokens":243,"reply":"```sql\nSELECT name FROM products WHERE price = '159.57';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00341","prompt_tokens":192,"reply":"```sql\nSELECT MIN(age) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00342","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE airline = 'Nordair' AND distance < 2500;\n```","reply_tokens":30}
+{"hit_limit":false,"id":"train_answers-00343","prompt_tokens":230,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00344","prompt_tokens":238,"reply":"```sql\nSELECT name FROM products WHERE price > 60;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00345","prompt_tokens":238,"reply":"```sql\nSELECT AVG(stock) FROM categories WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00346","prompt_tokens":199,"reply":"```sql\nSELECT name FROM students WHERE score < 69.6;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00347","prompt_tokens":221,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights WHERE origin = 'LHR';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00348","prompt_tokens":228,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE airline = 'Bluewing' AND delay_minutes > 40;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00349","prompt_tokens":192,"reply":"```sql\nSELECT AVG(age) FROM students WHERE campus = 'east';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00350","prompt_tokens":245,"reply":"```sql\nSELECT name FROM products WHERE rating >= 2.9;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00351","prompt_tokens":190,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00352","prompt_tokens":226,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 3;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00353","prompt_tokens":197,"reply":"```sql\nSELECT MIN(score) FROM students WHERE major = 'economics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00354","prompt_tokens":204,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'sales' AND years < 21;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00355","prompt_tokens":195,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'math';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00356","prompt_tokens":194,"reply":"```sql\nSELECT name FROM students WHERE age < 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00357","prompt_tokens":225,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'kitchen';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00358","prompt_tokens":197,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 3;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00359","prompt_tokens":192,"reply":"```sql\nSELECT MAX(score) FROM students WHERE campus = 'east';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00360","prompt_tokens":212,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'sales';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00361","prompt_tokens":226,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE airline = 'Nordair';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00362","prompt_tokens":220,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 180;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00363","prompt_tokens":239,"reply":"```sql\nSELECT AVG(stock) FROM categories WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00364","prompt_tokens":221,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights GROUP BY flight_id;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00365","prompt_tokens":222,"reply":"```sql\nSELECT MIN(distance) FROM flights WHERE origin = 'MAD';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00366","prompt_tokens":207,"reply":"```sql\nSELECT name, department, salary FROM employees WHERE department = 'marketing';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00367","prompt_tokens":207,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Madrid';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00368","prompt_tokens":213,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity > 14;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00369","prompt_tokens":221,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00370","prompt_tokens":201,"reply":"```sql\nSELECT name FROM employees WHERE years < 5;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00371","prompt_tokens":218,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00372","prompt_tokens":227,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'phone' AND amount < 340;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00373","prompt_tokens":233,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE brand = 'Globex';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00374","prompt_tokens":204,"reply":"```sql\nSELECT name FROM employees WHERE salary > 90000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00375","prompt_tokens":219,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00376","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE score < 42.8;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00377","prompt_tokens":194,"reply":"```sql\nSELECT MAX(score) FROM students WHERE major = 'physics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00378","prompt_tokens":242,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'toys' AND rating < 3.9;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00379","prompt_tokens":194,"reply":"```sql\nSELECT AVG(age) FROM students WHERE major = 'history';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00380","prompt_tokens":243,"reply":"```sql\nSELECT name FROM products WHERE stock < 140;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00381","prompt_tokens":245,"reply":"```sql\nSELECT MAX(price) FROM categories WHERE category = 'phones';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00382","prompt_tokens":204,"reply":"```sql\nSELECT name FROM employees WHERE salary = '90716';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00383","prompt_tokens":216,"reply":"```sql\nSELECT MAX(amount) FROM orders WHERE status = 'delivered';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00384","prompt_tokens":229,"reply":"```sql\nSELECT flight_id, COUNT(*) FROM flights WHERE origin = 'MAD' AND delay_minutes > 50;\n```","reply_tokens":33}
+{"hit_limit":false,"id":"train_answers-00385","prompt_tokens":189,"reply":"```sql\nSELECT AVG(score) FROM students WHERE major = 'history';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00386","prompt_tokens":224,"reply":"```sql\nSELECT flight_id, AVG(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00387","prompt_tokens":191,"reply":"```sql\nSELECT AVG(salary) FROM employees GROUP BY department;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00388","prompt_tokens":200,"reply":"```sql\nSELECT name FROM employees WHERE salary IS NOT NULL ORDER BY salary ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00389","prompt_tokens":225,"reply":"```sql\nSELECT MAX(distance) FROM flights WHERE origin = 'LHR';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00390","prompt_tokens":227,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'web' AND quantity < 13;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00391","prompt_tokens":214,"reply":"```sql\nSELECT AVG(quantity) FROM orders WHERE status = 'shipped';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00392","prompt_tokens":201,"reply":"```sql\nSELECT name FROM employees WHERE salary < 60000;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00393","prompt_tokens":213,"reply":"```sql\nSELECT airline, COUNT(*) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00394","prompt_tokens":227,"reply":"```sql\nSELECT flight_id, MAX(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00395","prompt_tokens":225,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights WHERE airline = 'Aerolux';\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00396","prompt_tokens":219,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'delivered' AND amount > 280;\n```","reply_tokens":28}
+{"hit_limit":false,"id":"train_answers-00397","prompt_tokens":231,"reply":"```sql\nSELECT AVG(delay_minutes) FROM flights WHERE origin = 'FRA';\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00398","prompt_tokens":245,"reply":"```sql\nSELECT name FROM products WHERE stock < 110;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00399","prompt_tokens":208,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'shipped';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00400","prompt_tokens":223,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > ?;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00401","prompt_tokens":237,"reply":"```sql\nSELECT rating FROM products WHERE category = 'toys' ORDER BY rating ASC LIMIT 1;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00402","prompt_tokens":216,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'app' AND amount > 220;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00403","prompt_tokens":246,"reply":"```sql\nSELECT AVG(price) FROM products WHERE brand = 'Globex';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00404","prompt_tokens":196,"reply":"```sql\nSELECT name FROM students WHERE age > 24;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00405","prompt_tokens":213,"reply":"```sql\nSELECT airline, MAX(distance) FROM flights GROUP BY airline;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00406","prompt_tokens":238,"reply":"```sql\nSELECT name FROM products WHERE stock = '287.39';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00407","prompt_tokens":238,"reply":"```sql\nSELECT rating FROM products WHERE category = 'electronics';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00408","prompt_tokens":204,"reply":"```sql\nSELECT name, MAIN, CASE WHEN MAIN > 21 THEN 'Math' END FROM students GROUP BY name;\n```","reply_tokens":35}
+{"hit_limit":false,"id":"train_answers-00409","prompt_tokens":199,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'math';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00410","prompt_tokens":229,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance > 2000;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00411","prompt_tokens":215,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'returned';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00412","prompt_tokens":212,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > ?;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00413","prompt_tokens":193,"reply":"```sql\nSELECT MIN(score) FROM students WHERE major = 'biology';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00414","prompt_tokens":230,"reply":"```sql\nSELECT flight_id, COUNT(*) FROM flights WHERE origin = 'LHR' AND delay_minutes > 40;\n```","reply_tokens":33}
+{"hit_limit":false,"id":"train_answers-00415","prompt_tokens":226,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE origin = 'FCO';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00416","prompt_tokens":216,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00417","prompt_tokens":216,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00418","prompt_tokens":221,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights GROUP BY flight_id;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00419","prompt_tokens":213,"reply":"```sql\nSELECT MAX(quantity) FROM orders WHERE status = 'cancelled';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00420","prompt_tokens":215,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'phone' AND quantity > 6;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00421","prompt_tokens":240,"reply":"```sql\nSELECT AVG(stock) FROM products WHERE category = 'kitchen';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00422","prompt_tokens":194,"reply":"```sql\nSELECT name FROM students WHERE score > 40;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00423","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00424","prompt_tokens":199,"reply":"```sql\nSELECT name FROM employees WHERE salary = '142991';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00425","prompt_tokens":220,"reply":"```sql\nSELECT MAX(quantity) FROM orders WHERE channel = 'store';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00426","prompt_tokens":202,"reply":"```sql\nSELECT name, COUNT(*) FROM students WHERE campus = 'east';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00427","prompt_tokens":222,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00428","prompt_tokens":227,"reply":"```sql\nSELECT flight_id, AVG(delay_minutes) FROM flights GROUP BY flight_id;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00429","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00430","prompt_tokens":205,"reply":"```sql\nSELECT name FROM employees WHERE salary = '96604';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00431","prompt_tokens":193,"reply":"```sql\nSELECT MAX(age) FROM students WHERE major = 'history';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00432","prompt_tokens":199,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east' AND score > 30;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00433","prompt_tokens":227,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights WHERE origin = 'FRA';\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00434","prompt_tokens":247,"reply":"```sql\nSELECT name FROM products WHERE price < 110;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00435","prompt_tokens":187,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'history';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00436","prompt_tokens":237,"reply":"```sql\nSELECT name FROM products WHERE price < '1.8';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00437","prompt_tokens":240,"reply":"```sql\nSELECT stock FROM products WHERE category = 'garden';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00438","prompt_tokens":230,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE delay_minutes < 130;\n```","reply_tokens":23}
+{"hit_limit":false,"id":"train_answers-00439","prompt_tokens":213,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'phone';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00440","prompt_tokens":248,"reply":"```sql\nSELECT name FROM products WHERE stock < 360;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00441","prompt_tokens":244,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'office';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00442","prompt_tokens":221,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00443","prompt_tokens":225,"reply":"```sql\nSELECT airline, MIN(distance) FROM flights WHERE airline = 'Sunjet';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00444","prompt_tokens":212,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE city = 'Madrid' AND salary > 100000;\n```","reply_tokens":31}
+{"hit_limit":false,"id":"train_answers-00445","prompt_tokens":199,"reply":"```sql\nSELECT AVG(salary) FROM employees WHERE city = 'Berlin';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00446","prompt_tokens":220,"reply":"```sql\nSELECT order_id, COUNT(*) FROM orders WHERE quantity = 13;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00447","prompt_tokens":202,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = ' finance';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00448","prompt_tokens":224,"reply":"```sql\nSELECT flight_id, MAX(distance) FROM flights GROUP BY flight_id;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00449","prompt_tokens":232,"reply":"```sql\nSELECT MAX(price) FROM products WHERE category = 'electronics';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00450","prompt_tokens":198,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'south' AND score > 20;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00451","prompt_tokens":242,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'kitchen';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00452","prompt_tokens":229,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 120;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00453","prompt_tokens":229,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'office';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00454","prompt_tokens":245,"reply":"```sql\nSELECT name FROM products WHERE price < ?;\n```","reply_tokens":15}
+{"hit_limit":false,"id":"train_answers-00455","prompt_tokens":213,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE channel = 'app';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00456","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE campus = 'east' AND score > 50;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00457","prompt_tokens":217,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE origin = 'FCO';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00458","prompt_tokens":199,"reply":"```sql\nSELECT name FROM students WHERE age < 21;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00459","prompt_tokens":247,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'garden';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00460","prompt_tokens":221,"reply":"```sql\nSELECT order_id FROM orders WHERE amount > ?;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00461","prompt_tokens":225,"reply":"```sql\nSELECT MIN(distance) FROM flights WHERE origin = 'LHR';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00462","prompt_tokens":242,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'office' AND stock < 180;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00463","prompt_tokens":245,"reply":"```sql\nSELECT AVG(rating) FROM products WHERE category = 'toys';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00464","prompt_tokens":221,"reply":"```sql\nSELECT flight_id FROM flights WHERE delay_minutes > 130;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00465","prompt_tokens":204,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'engineering';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00466","prompt_tokens":227,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 2;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00467","prompt_tokens":218,"reply":"```sql\nSELECT AVG(amount) FROM orders WHERE channel = 'phone';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00468","prompt_tokens":245,"reply":"```sql\nSELECT category, rating FROM products WHERE category = 'garden' AND rating > 3;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00469","prompt_tokens":238,"reply":"```sql\nSELECT AVG(price) FROM products WHERE category = 'office';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00470","prompt_tokens":236,"reply":"```sql\nSELECT name FROM products WHERE rating > 3;\n```","reply_tokens":16}
+{"hit_limit":false,"id":"train_answers-00471","prompt_tokens":191,"reply":"```sql\nSELECT COUNT(*) FROM students WHERE major = 'economics';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00472","prompt_tokens":222,"reply":"```sql\nSELECT flight_id FROM flights WHERE distance IS NOT NULL ORDER BY distance ASC LIMIT 3;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00473","prompt_tokens":195,"reply":"```sql\nSELECT MIN(salary) FROM employees WHERE city = 'London';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00474","prompt_tokens":210,"reply":"```sql\nSELECT name, COUNT(*) FROM employees WHERE city = 'Berlin';\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00475","prompt_tokens":204,"reply":"```sql\nSELECT AVG(salary) FROM employees WHERE city = 'Rome';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00476","prompt_tokens":227,"reply":"```sql\nSELECT order_id FROM orders WHERE amount < 240;\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00477","prompt_tokens":200,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'sales';\n```","reply_tokens":20}
+{"hit_limit":false,"id":"train_answers-00478","prompt_tokens":222,"reply":"```sql\nSELECT order_id, AVG(amount) FROM orders GROUP BY order_id;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00479","prompt_tokens":192,"reply":"```sql\nSELECT MAX(score) FROM students WHERE campus = 'east';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00480","prompt_tokens":229,"reply":"```sql\nSELECT COUNT(*) FROM flights WHERE airline = 'Sunjet' AND distance < 2300;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00481","prompt_tokens":197,"reply":"```sql\nSELECT COUNT(*) FROM employees WHERE department = 'support';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00482","prompt_tokens":215,"reply":"```sql\nSELECT order_id FROM orders WHERE quantity > 6;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00483","prompt_tokens":192,"reply":"```sql\nSELECT AVG(years_of_service) FROM employees;\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00484","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE score IS NOT NULL ORDER BY score ASC LIMIT 5;\n```","reply_tokens":24}
+{"hit_limit":false,"id":"train_answers-00485","prompt_tokens":232,"reply":"```sql\nSELECT stock FROM products WHERE category = 'electronics';\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00486","prompt_tokens":230,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'phone' AND amount < 330;\n```","reply_tokens":27}
+{"hit_limit":false,"id":"train_answers-00487","prompt_tokens":242,"reply":"```sql\nSELECT brand, AVG(rating) FROM products GROUP BY brand;\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00488","prompt_tokens":198,"reply":"```sql\nSELECT name FROM students WHERE age < 22;\n```","reply_tokens":17}
+{"hit_limit":false,"id":"train_answers-00489","prompt_tokens":234,"reply":"```sql\nSELECT COUNT(*) FROM products WHERE category = 'kitchen' ORDER BY stock ASC LIMIT 5;\n```","reply_tokens":29}
+{"hit_limit":false,"id":"train_answers-00490","prompt_tokens":231,"reply":"```sql\nSELECT flight_id, MIN(delay_minutes) FROM flights WHERE delay_minutes < ?;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00491","prompt_tokens":245,"reply":"```sql\nSELECT rating FROM products WHERE brand = 'Umbra';\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00492","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'store' AND quantity < 15;\n```","reply_tokens":26}
+{"hit_limit":false,"id":"train_answers-00493","prompt_tokens":224,"reply":"```sql\nSELECT AVG(distance) FROM flights WHERE origin = 'CDG';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00494","prompt_tokens":248,"reply":"```sql\nSELECT name FROM products WHERE stock < 280;\n```","reply_tokens":18}
+{"hit_limit":false,"id":"train_answers-00495","prompt_tokens":223,"reply":"```sql\nSELECT airline, MAX(delay_minutes) FROM flights GROUP BY airline;\n```","reply_tokens":22}
+{"hit_limit":false,"id":"train_answers-00496","prompt_tokens":198,"reply":"```sql\nSELECT name FROM employees WHERE salary = '134538';\n```","reply_tokens":21}
+{"hit_limit":false,"id":"train_answers-00497","prompt_tokens":197,"reply":"```sql\nSELECT MAX(age) FROM students WHERE campus = 'south';\n```","reply_tokens":19}
+{"hit_limit":false,"id":"train_answers-00498","prompt_tokens":215,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE channel = 'app' AND quantity > 7;\n```","reply_tokens":25}
+{"hit_limit":false,"id":"train_answers-00499","prompt_tokens":220,"reply":"```sql\nSELECT COUNT(*) FROM orders WHERE status = 'returned';\n```","reply_tokens":20}

@@ -1,0 +1,38 @@
+{
+  "data": {
+    "file": "data/train_answers.jsonl",
+    "questions": 500,
+    "sha256": "142d72ce7c8eb28d5a8eede2b882f8cbcaf70732b1ea608c921f83f05567d4a6"
+  },
+  "generation": {
+    "batch_size": 16,
+    "decoding": "greedy",
+    "max_new_tokens": 256
+  },
+  "hit_limit": 0,
+  "model": {
+    "adapter": "/content/drive/MyDrive/execreward/checkpoints/sft_n100",
+    "device": "cuda",
+    "dtype": "float16",
+    "name": "HuggingFaceTB/SmolLM2-135M-Instruct"
+  },
+  "provenance": {
+    "configs": [
+      "configs/models.toml",
+      "configs/eval.toml"
+    ],
+    "git_commit": "79d291d79a21a0645faee01d809042e76980ce13",
+    "git_dirty": true,
+    "packages": {
+      "peft": "0.22.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.0"
+    },
+    "python": "3.13.16",
+    "sqlite": "3.45.1"
+  },
+  "seconds": {
+    "generate": 78.692224012,
+    "load": 5.468378733000009
+  }
+}
